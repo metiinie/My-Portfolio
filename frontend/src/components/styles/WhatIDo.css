@@ -241,7 +241,7 @@
 }
 
 .what-content-active .what-content-details {
-  max-height: 280px;
+  max-height: 520px;
   opacity: 1;
   margin-top: 14px;
   padding-top: 14px;
@@ -362,7 +362,7 @@
   }
 
   .what-content-active .what-content-details {
-    max-height: 340px;
+    max-height: 560px;
   }
 }
 

@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import * as THREE from "three";
 import setCharacter from "./utils/character";
 import setLighting from "./utils/lighting";
-import { useLoading } from "../../context/LoadingProvider";
+import { useLoading } from "../../context/LoadingContext";
 import handleResize from "./utils/resizeUtils";
 import {
   handleMouseMove,
@@ -11,8 +11,8 @@ import {
   handleTouchMove,
 } from "./utils/mouseUtils";
 import setAnimations from "./utils/animationUtils";
-import { setProgress } from "../Loading";
-import { setCharTimeline, setAllTimeline } from "../utils/GsapScroll";
+import { setProgress } from "../../utils/loadingProgress";
+import { setCharTimeline, setAllTimeline, cleanupTimelines } from "../utils/GsapScroll";
 
 const Scene = () => {
   const canvasDiv = useRef<HTMLDivElement | null>(null);
@@ -25,12 +25,11 @@ const Scene = () => {
     let isDisposed = false;
     const containerEl = canvasDiv.current;
 
-    // Ensure no stale canvas elements remain from previous mounts
     const existingCanvases = containerEl.querySelectorAll("canvas");
     existingCanvases.forEach((c) => c.remove());
 
-    let rect = containerEl.getBoundingClientRect();
-    let container = {
+    const rect = containerEl.getBoundingClientRect();
+    const container = {
       width: rect.width || window.innerWidth,
       height: rect.height || window.innerHeight,
     };
@@ -49,16 +48,15 @@ const Scene = () => {
     containerEl.appendChild(renderer.domElement);
 
     const camera = new THREE.PerspectiveCamera(14.5, aspect, 0.1, 1000);
-    camera.position.z = 10;
     camera.position.set(0, 13.1, 24.7);
     camera.zoom = 0.95;
     camera.updateProjectionMatrix();
 
     let headBone: THREE.Object3D | null = null;
-    let screenLight: any | null = null;
+    let screenLight: THREE.Mesh | null = null;
     let mixer: THREE.AnimationMixer | null = null;
     let loadedCharacter: THREE.Object3D | null = null;
-    let rafId: number;
+    let rafId = 0;
     let hasFinishedLoading = false;
     let introTimer: ReturnType<typeof setTimeout> | undefined;
     let cleanupHover: (() => void) | undefined;
@@ -66,12 +64,12 @@ const Scene = () => {
     const clock = new THREE.Clock();
 
     const light = setLighting(scene);
-    let progress = setProgress((value) => {
+    const progress = setProgress((value) => {
       if (!isDisposed) {
         setLoading(value);
       }
     });
-    const { loadCharacter } = setCharacter(renderer, scene, camera);
+    const { loadCharacter } = setCharacter();
 
     const onResize = () => {
       if (!isDisposed && loadedCharacter) {
@@ -79,7 +77,6 @@ const Scene = () => {
       }
     };
 
-    // Safety fallback: ensure clients never wait more than ~1.2s
     const maxWaitTimer = setTimeout(() => {
       if (!isDisposed && !hasFinishedLoading) {
         hasFinishedLoading = true;
@@ -109,7 +106,8 @@ const Scene = () => {
           // Ignore synchronous shader pre-compile warning if any
         }
         headBone = loadedCharacter.getObjectByName("spine006") || null;
-        screenLight = loadedCharacter.getObjectByName("screenlight") || null;
+        const foundLight = loadedCharacter.getObjectByName("screenlight");
+        screenLight = foundLight instanceof THREE.Mesh ? foundLight : null;
 
         setCharTimeline(loadedCharacter, camera);
         setAllTimeline();
@@ -138,23 +136,28 @@ const Scene = () => {
         }
       });
 
-    let mouse = { x: 0, y: 0 },
-      interpolation = { x: 0.1, y: 0.2 };
+    let mouse = { x: 0, y: 0 };
+    let interpolation = { x: 0.1, y: 0.2 };
 
     const onMouseMove = (event: MouseEvent) => {
       handleMouseMove(event, (x, y) => (mouse = { x, y }));
     };
+
+    const onTouchMove = (e: TouchEvent) => {
+      handleTouchMove(e, (x, y) => (mouse = { x, y }));
+    };
+
     let debounce: ReturnType<typeof setTimeout> | undefined;
+    let touchTargetEl: HTMLElement | null = null;
     const onTouchStart = (event: TouchEvent) => {
-      const element = event.target as HTMLElement;
+      touchTargetEl = event.target as HTMLElement;
       debounce = setTimeout(() => {
-        element?.addEventListener("touchmove", (e: TouchEvent) =>
-          handleTouchMove(e, (x, y) => (mouse = { x, y }))
-        );
+        touchTargetEl?.addEventListener("touchmove", onTouchMove);
       }, 200);
     };
 
     const onTouchEnd = () => {
+      touchTargetEl?.removeEventListener("touchmove", onTouchMove);
       handleTouchEnd((x, y, interpolationX, interpolationY) => {
         mouse = { x, y };
         interpolation = { x: interpolationX, y: interpolationY };
@@ -193,11 +196,25 @@ const Scene = () => {
     return () => {
       isDisposed = true;
       progress.destroy();
+      cleanupTimelines();
       if (cleanupHover) cleanupHover();
       cancelAnimationFrame(rafId);
       clearTimeout(debounce);
       clearTimeout(maxWaitTimer);
       clearTimeout(introTimer);
+      touchTargetEl?.removeEventListener("touchmove", onTouchMove);
+
+      scene.traverse((obj) => {
+        if (obj instanceof THREE.Mesh) {
+          obj.geometry?.dispose();
+          if (Array.isArray(obj.material)) {
+            obj.material.forEach((m) => m.dispose());
+          } else {
+            obj.material?.dispose();
+          }
+        }
+      });
+      light.dispose();
       scene.clear();
       renderer.dispose();
       window.removeEventListener("resize", onResize);
@@ -210,17 +227,15 @@ const Scene = () => {
         landingDiv.removeEventListener("touchend", onTouchEnd);
       }
     };
-  }, []);
+  }, [setLoading]);
 
   return (
-    <>
-      <div className="character-container">
-        <div className="character-model" ref={canvasDiv}>
-          <div className="character-rim"></div>
-          <div className="character-hover" ref={hoverDivRef}></div>
-        </div>
+    <div className="character-container">
+      <div className="character-model" ref={canvasDiv}>
+        <div className="character-rim"></div>
+        <div className="character-hover" ref={hoverDivRef}></div>
       </div>
-    </>
+    </div>
   );
 };
 

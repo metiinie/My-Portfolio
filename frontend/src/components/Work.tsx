@@ -10,57 +10,57 @@ gsap.registerPlugin(ScrollTrigger);
 
 const Work = () => {
   useEffect(() => {
-    // Disable pinning on mobile to allow scrolling
-    if (window.innerWidth <= 768) return;
+    const mm = gsap.matchMedia();
 
-    let translateX: number = 0;
+    mm.add("(min-width: 769px)", () => {
+      const getTranslateX = () => {
+        const box = document.getElementsByClassName("work-box");
+        if (box.length === 0) return 0;
+        const workContainer = document.querySelector(".work-container");
+        const firstBox = box[0] as HTMLElement;
+        const parentEl = firstBox.parentElement;
+        if (!workContainer || !parentEl) return 0;
+        const startLeft =
+          workContainer.getBoundingClientRect().left +
+          parseFloat(window.getComputedStyle(parentEl).marginLeft || "0");
+        const rect = firstBox.getBoundingClientRect();
+        const totalCardsWidth = rect.width * box.length;
+        return Math.max(0, startLeft + totalCardsWidth - window.innerWidth + 60);
+      };
 
-    function setTranslateX() {
-      const box = document.getElementsByClassName("work-box");
-      if (box.length === 0) return;
-      const rectLeft = document
-        .querySelector(".work-container")!
-        .getBoundingClientRect().left;
-      const rect = box[0].getBoundingClientRect();
-      const parentWidth = box[0].parentElement!.getBoundingClientRect().width;
-      let padding: number =
-        parseInt(window.getComputedStyle(box[0]).padding) / 2;
-      translateX = rect.width * box.length - (rectLeft + parentWidth) + padding;
-    }
+      const timeline = gsap.timeline({
+        scrollTrigger: {
+          trigger: ".work-section",
+          start: "top top",
+          end: () => `+=${getTranslateX()}`,
+          scrub: 1,
+          pin: true,
+          pinSpacing: true,
+          anticipatePin: 1,
+          id: "work",
+          invalidateOnRefresh: true,
+        },
+      });
 
-    setTranslateX();
+      timeline.to(".work-flex", {
+        x: () => -getTranslateX(),
+        ease: "none",
+      });
 
-    let timeline = gsap.timeline({
-      scrollTrigger: {
-        trigger: ".work-section",
-        start: "top top",
-        end: `+=${translateX}`,
-        scrub: 1,
-        pin: true,
-        pinSpacing: true,
-        anticipatePin: 1,
-        id: "work",
-        invalidateOnRefresh: true,
-      },
+      ScrollTrigger.refresh();
+
+      return () => {
+        timeline.kill();
+      };
     });
 
-    timeline.to(".work-flex", {
-      x: -translateX,
-      ease: "none",
-    });
-
-    // Refresh ScrollTrigger after layout settles
-    ScrollTrigger.refresh();
-
-    // Clean up
     return () => {
-      timeline.kill();
-      ScrollTrigger.getById("work")?.kill();
+      mm.revert();
     };
   }, []);
 
   return (
-    <div className="work-section" id="work">
+    <section className="work-section" id="work" aria-label="Selected Works">
       <div className="work-container section-container">
         <h2>
           My <span>Work</span>
@@ -120,11 +120,10 @@ const Work = () => {
               </div>
             </div>
           ))}
-          {/* See All Works Button */}
           <div className="work-box work-box-cta">
             <div className="see-all-works">
               <h3>Want to see more?</h3>
-              <p>Explore all of my projects and creations</p>
+              <p>Explore all {config.projects.length} projects and engineering case studies</p>
               <Link
                 to="/myworks"
                 className="see-all-btn"
@@ -141,7 +140,7 @@ const Work = () => {
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

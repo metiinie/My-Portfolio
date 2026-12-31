@@ -4,8 +4,8 @@ import { FaGraduationCap, FaAward, FaCertificate, FaCheckCircle } from "react-ic
 
 const getDisplayYear = (period: string) => {
   if (period.includes("Present")) return "NOW";
-  const match = period.match(/\b(20\d{2})\b/);
-  return match ? match[1] : period;
+  const matches = period.match(/\b(20\d{2})\b/g);
+  return matches ? matches[matches.length - 1] : period;
 };
 
 const Career = () => {

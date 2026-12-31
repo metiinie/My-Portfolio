@@ -4,9 +4,13 @@ import gsap from "gsap";
 
 const Cursor = () => {
   const cursorRef = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
+    const mediaQuery = window.matchMedia("(min-width: 600px) and (pointer: fine)");
+    if (!mediaQuery.matches) return;
+
     let hover = false;
-    let rafId: number;
+    let rafId = 0;
     const cursor = cursorRef.current;
     if (!cursor) return;
 

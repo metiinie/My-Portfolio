@@ -1,5 +1,6 @@
 .work-section h2 {
-  margin-top: 100px;
+  margin-top: clamp(56px, 7vh, 92px);
+  margin-bottom: 18px;
   font-size: 70px;
   font-weight: 500;
 }

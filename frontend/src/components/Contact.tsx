@@ -44,6 +44,16 @@ const Contact = () => {
     e.preventDefault();
     if (formStatus === "sending") return;
 
+    const cleanName = senderName.trim();
+    const cleanEmail = senderEmail.trim();
+    const cleanMessage = message.trim();
+
+    if (!cleanName || !cleanEmail || !cleanMessage) {
+      setErrorMessage("Please fill in your name, email address, and message.");
+      setFormStatus("error");
+      return;
+    }
+
     setFormStatus("sending");
     setErrorMessage("");
 
@@ -55,14 +65,12 @@ const Contact = () => {
           Accept: "application/json",
         },
         body: JSON.stringify({
-          name: senderName.trim() || "Portfolio Visitor",
-          email: senderEmail.trim(),
-          _replyto: senderEmail.trim(),
+          name: cleanName,
+          email: cleanEmail,
+          _replyto: cleanEmail,
           topic: selectedTopic,
-          _subject: `[Portfolio Inquiry · ${selectedTopic}]${senderName.trim() ? ` — ${senderName.trim()}` : ""}`,
-          message:
-            message.trim() ||
-            `I'd love to discuss a ${selectedTopic} opportunity with you.`,
+          _subject: `[Portfolio Inquiry · ${selectedTopic}] — ${cleanName}`,
+          message: cleanMessage,
         }),
       });
 
@@ -89,16 +97,13 @@ const Contact = () => {
   return (
     <section className="contact-section section-container" id="contact">
       <div className="contact-container">
-        {/* Section Title */}
         <div className="contact-top-header">
           <h2 className="contact-main-title">
             Let Me <span>Hear You</span>
           </h2>
         </div>
 
-        {/* Two-Column Minimal Layout */}
         <div className="contact-minimal-grid">
-          {/* Left Column: Info Table Rows */}
           <div className="contact-left-list">
             <div className="contact-list-row">
               <span className="contact-row-label">EMAIL</span>
@@ -135,6 +140,15 @@ const Contact = () => {
             </div>
 
             <div className="contact-list-row">
+              <span className="contact-row-label">LOCATION</span>
+              <div className="contact-row-val-group">
+                <span className="contact-row-value">
+                  {config.contact.location} · Onsite &amp; Remote
+                </span>
+              </div>
+            </div>
+
+            <div className="contact-list-row">
               <span className="contact-row-label">LINKEDIN</span>
               <div className="contact-row-val-group">
                 <a
@@ -144,7 +158,7 @@ const Contact = () => {
                   className="contact-row-value contact-ext-link"
                   data-cursor="disable"
                 >
-                  in/awolbuilds <MdArrowOutward className="ext-arrow" />
+                  in/awolbuilds <MdArrowOutward className="ext-arrow" aria-hidden="true" />
                 </a>
               </div>
             </div>
@@ -159,22 +173,45 @@ const Contact = () => {
                   className="contact-row-value contact-ext-link"
                   data-cursor="disable"
                 >
-                  @metiinie <MdArrowOutward className="ext-arrow" />
+                  @metiinie <MdArrowOutward className="ext-arrow" aria-hidden="true" />
+                </a>
+              </div>
+            </div>
+
+            <div className="contact-list-row">
+              <span className="contact-row-label">SOCIAL</span>
+              <div className="contact-row-val-group contact-social-links">
+                <a
+                  href={config.contact.twitter}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="contact-row-value contact-ext-link"
+                  data-cursor="disable"
+                >
+                  X / @awolbuilds <MdArrowOutward className="ext-arrow" aria-hidden="true" />
+                </a>
+                <a
+                  href={config.contact.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="contact-row-value contact-ext-link"
+                  data-cursor="disable"
+                >
+                  Instagram <MdArrowOutward className="ext-arrow" aria-hidden="true" />
                 </a>
               </div>
             </div>
           </div>
 
-          {/* Right Column: Minimalist Form */}
           <form className="contact-minimal-form" onSubmit={handleSendEmail}>
-            {/* What are we building? columns */}
             <div className="minimal-field-group">
-              <label className="minimal-field-label">WHAT ARE WE BUILDING?</label>
-              <div className="what-we-build-grid">
+              <span className="minimal-field-label">WHAT ARE WE BUILDING?</span>
+              <div className="what-we-build-grid" role="group" aria-label="Inquiry topic">
                 {INQUIRY_TOPICS.map((topic) => (
                   <button
                     key={topic}
                     type="button"
+                    aria-pressed={selectedTopic === topic}
                     className={`build-topic-btn ${selectedTopic === topic ? "active" : ""}`}
                     onClick={() => setSelectedTopic(topic)}
                     data-cursor="disable"
@@ -260,7 +297,6 @@ const Contact = () => {
           </form>
         </div>
 
-        {/* Bottom Hairline Footer */}
         <div className="contact-minimal-footer">
           <p>
             Designed and Developed by <span>{config.developer.fullName}</span>

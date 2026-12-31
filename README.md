@@ -25,57 +25,57 @@ Full-Stack Web and Cross-Platform Mobile Developer with 3 years of experience ac
 
 ## 🎓 Education
 
-### **Dire Dawa University** | Jan 2021 – Jan 2025
+### **Dire Dawa University** | Jan 2021 – Jan 2026
 - **Degree**: B.Sc. in Software Engineering
-- Earned a B.Sc. in Software Engineering, applying software development principles to academic and practical projects.
-- Developed strong foundations in algorithms, database engineering, system design, and software architecture.
-- Applied engineering knowledge through software development projects and collaborative problem-solving.
+- Graduated with a B.Sc. in Software Engineering, applying software engineering principles to academic and real-world production systems.
+- Developed strong foundations in algorithms, database engineering, distributed systems, and software architecture.
+- Completed remote internships and freelance production systems while studying (2024 – Jan 2026), then transitioned to working across both onsite and remote teams after graduation.
 
 ---
 
 ## 💼 Professional Experience
 
 ### 1. **Software Engineer - Applied AI** | AfterQuery
-*Nov 2026 – Present | Remote, San Francisco, US*
+*Nov 2026 – Present | Remote · San Francisco, US*
 - Building and scaling complex data-capturing workflows across web (Next.js) and desktop (Python).
 - Architecting and optimizing high-throughput, low-latency data pipelines under heavy loads using GCP/AWS serverless cloud functions, Redis caching, Elasticsearch indexing, and Kafka/RabbitMQ message queues.
 - Developing AI research, LLM evaluation, and human-in-the-loop (HITL) workflows while collaborating closely with the founding team on product strategy and engineering best practices.
 
 ### 2. **Full-Stack Software Engineer - Testing & Evaluation** | AfterQuery
-*Aug 2026 – Oct 2026 | Remote, San Francisco, US*
+*Aug 2026 – Oct 2026 | Remote · San Francisco, US*
 - Engineered full-stack applications and testing and evaluation workflows using TypeScript, React, Node.js, SQL, and REST APIs.
 - Translated ambiguous requirements into relational data models, authentication flows, evaluation workflows, and business logic, applying strict input validation, role-based access control (RBAC), and structured error handling.
 
-### 3. **Fullstack Developer (Freelance)** | Addis Ababa City Administration, Innovation & Technology Development Bureau
-*Mar 2026 – Aug 2026 | Addis Ababa, Ethiopia*
-- Designed and delivered **Civic Eye**, a community-driven public infrastructure reporting platform built on an evidence-first, trust-based model enabling citizens to report and validate local problems with photo and geolocation evidence.
-- Built a secure multi-role system for citizens, moderators, and city administrators using Laravel, Vue.js, PostgreSQL, and a RESTful API backend.
-- Collaborated directly with city officials to align the platform with real government workflows; awarded an official freelance completion letter upon delivery.
-
-### 4. **Software Engineering Intern** | Qelem Meda Technologies
-*Mar 2026 – Sep 2026 | Addis Ababa, Ethiopia*
-- Contributed production-level fullstack features across multiple client projects using React.js, Node.js, and PostgreSQL in an agile team environment.
+### 3. **Software Engineering Intern** | Qelem Meda Technologies
+*Mar 2026 – Sep 2026 | Onsite · Addis Ababa, Ethiopia*
+- Worked onsite to contribute production-level fullstack features across multiple client projects using React.js, Node.js, and PostgreSQL in an agile team environment.
 - Participated in sprint planning, code reviews, and technical documentation, consistently delivering maintainable code under project deadlines.
 - Completed the full structured internship programme and received a formal completion certificate and recommendation letter.
 
-### 5. **Fullstack Developer (Freelance)** | Fanos Tech P.L.C
-*Jan 2024 – Jan 2025 | Addis Ababa, Ethiopia*
-- Built the **Code Enforcement Management System** for the Addis Ababa city government, a Laravel and Filament platform digitizing urban rule-violation tracking and public awareness campaigns.
-- Implemented secure, role-based data flows and full audit trails, translating complex government operational workflows into a reliable digital solution.
-- Awarded a recommendation letter following successful project handover and client acceptance.
+### 4. **Fullstack Developer (Freelance)** | Addis Ababa City Administration, Innovation & Technology Development Bureau
+*Mar 2026 – Aug 2026 | Onsite & Remote · Addis Ababa, Ethiopia*
+- Designed and delivered **Civic Eye**, a community-driven public infrastructure reporting platform built on an evidence-first, trust-based model enabling citizens to report and validate local problems with photo and geolocation evidence.
+- Built a secure multi-role system for citizens, moderators, and city administrators using Laravel, Vue.js, PostgreSQL, and a RESTful API backend.
+- Collaborated directly onsite with city officials and remotely to align the platform with real government workflows; awarded an official freelance completion letter upon delivery.
 
-### 6. **Software Engineering Intern** | Zemenay Tech
-*Sep 2025 – Jan 2026 | Addis Ababa, Ethiopia*
-- Developed frontend and backend features for client-facing web applications using React.js and Node.js within an agile development team.
+### 5. **Software Engineering Intern** | Zemenay Tech
+*Sep 2025 – Jan 2026 | Remote (While B.Sc. Student) · Addis Ababa, Ethiopia*
+- Worked remotely while completing my B.Sc. degree to develop frontend and backend features for client-facing web applications using React.js and Node.js within an agile development team.
 - Engaged in daily standups, sprint retrospectives, and peer code reviews, building strong collaborative engineering habits.
 - Completed the internship programme and received both a completion certificate and a formal recommendation letter.
+
+### 6. **Fullstack Developer (Freelance)** | Fanos Tech P.L.C
+*Jan 2024 – Jan 2025 | Remote (While B.Sc. Student) · Addis Ababa, Ethiopia*
+- Worked remotely during university studies to build the **Code Enforcement Management System** for the Addis Ababa city government, a Laravel and Filament platform digitizing urban rule-violation tracking and public awareness campaigns.
+- Implemented secure, role-based data flows and full audit trails, translating complex government operational workflows into a reliable digital solution.
+- Awarded a recommendation letter following successful project handover and client acceptance.
 
 ---
 
 ## 📜 Certifications & Recognitions
 
-- **Freelance Completion Letter**: Addis Ababa City Administration, Innovation & Technology Development Bureau (Jan 2026 – Aug 2026)
 - **Internship Completion Certificate**: Qelem Meda Technologies (Mar 2026 – Sep 2026)
+- **Freelance Completion Letter**: Addis Ababa City Administration, Innovation & Technology Development Bureau (Mar 2026 – Aug 2026)
 - **Internship Completion Certificate**: Zemenay Tech (Sep 2025 – Jan 2026)
 - **Recommendation Letter**: Fanos Tech P.L.C (Jan 2024 – Jan 2025)
 - **Hackathon Certifications**: More than 5 hackathon awards and competitive engineering recognitions
@@ -144,15 +144,17 @@ Full-Stack Web and Cross-Platform Mobile Developer with 3 years of experience ac
 - **3D & Visuals**: Three.js, WebGL, GSAP, Lenis Smooth Scroll
 - **Styles**: Custom Vanilla CSS with responsive design system and glassmorphism
 - **Interactive AI Persona & Chess Engine**: Integrated on `/play` with serverless API
-- **Curriculum Vitae View**: Printable PDF CV at `/resume.pdf`
 
 ---
 
 ## 📂 Project Structure
 
 ```text
+├── api/               # Vercel serverless entrypoint re-exporting backend chat handler
+├── backend/           # Node.js HTTP server & multi-provider AI chat persona service
 ├── frontend/          # React 18 + TypeScript + Vite + Three.js client application
-├── backend/           # Node.js / Serverless API service (AI chat persona endpoint)
+├── vercel.json        # Vercel build & SPA/API routing configuration
+├── render.yaml        # Render backend service configuration
 └── README.md          # Project documentation
 ```
 

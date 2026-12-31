@@ -3,7 +3,7 @@ export const config = {
         name: "Awol",
         fullName: "Awol Ibrahim",
         initials: "AI",
-        title: "Full-Stack Web & Cross-Platform Mobile Developer",
+        title: "Applied AI & Full-Stack Software Engineer",
         subtitle: "3+ Years Experience · Applied AI, Full-Stack Web & Mobile Systems",
         headline: "I build fast, reliable web, mobile, and Applied AI systems.",
         description: "Software Engineer – Applied AI at AfterQuery and Full-Stack Web & Mobile Developer with 3+ years of experience shipping AI pipelines, decision-support agents, and production web & mobile platforms.",
@@ -22,13 +22,6 @@ export const config = {
             "Cross-Platform Mobile Apps",
             "Government & Business Systems",
             "Explainable AI Agents"
-        ],
-        careers: [
-            "FULL-STACK DEVELOPER",
-            "CROSS-PLATFORM MOBILE DEVELOPER",
-            "SCALABLE ERP SYSTEMS ENGINEER",
-            "GOVERNMENT SYSTEMS ARCHITECT",
-            "AI & INTELLIGENT SOLUTIONS DEVELOPER"
         ]
     },
     social: {
@@ -45,56 +38,49 @@ export const config = {
     },
     about: {
         title: "About Me",
-        subtitle: "Software Engineer - Applied AI · Full-Stack Web · Cross-Platform Mobile",
         description: "I'm Awol Ibrahim Ayalew — a Software Engineer specializing in Applied AI and Full-Stack Web & Mobile systems, turning complex real-world problems into reliable production software.",
         story: [
-            "Working remotely as a Software Engineer – Applied AI at AfterQuery (San Francisco), I build and scale Next.js web and Python desktop data-capturing workflows, LLM evaluation pipelines, and human-in-the-loop systems powered by GCP/AWS serverless functions, Redis, Elasticsearch, Kafka, and RabbitMQ. Previously there as a Full-Stack Software Engineer – Testing & Evaluation, I engineered TypeScript, React, Node.js, and SQL applications with strict RBAC and validation — building on earlier engineering internships at Qelem Meda Technologies and Zemenay Tech alongside my B.Sc. Software Engineering studies at Dire Dawa University.",
-            "Across public institutions and startups, I ship Python, web, and mobile software built for real-world constraints: Addis Ababa's live Code Enforcement Management System (denb.aacea.gov.et) with offline-first sync, the Civic Eye infrastructure reporting platform, Soily (an explainable plot-level agricultural AI agent in English, Amharic, and Afaan Oromo), Enqu Made (a FastAPI and Next.js marketplace for verified Ethiopian artisans), OpenCV facial recognition attendance, privacy-first healthcare software (Lib le Lib), and real-time QR ordering (Safeland Cafe)."
-        ],
-        approach: "Model the domain clearly, keep interfaces simple, test critical paths, and ship reliably.",
-        whatIBuild: [
-            "Full-stack web apps & municipal dashboards",
-            "Cross-platform mobile apps (React Native & Expo)",
-            "High-throughput data pipelines & APIs",
-            "Applied AI agents & LLM evaluation workflows"
+            "Working remotely as a Software Engineer – Applied AI at AfterQuery (San Francisco), I build and scale Next.js web and Python desktop data-capturing workflows, LLM evaluation pipelines, and human-in-the-loop systems powered by GCP/AWS serverless functions, Redis, Elasticsearch, Kafka, and RabbitMQ. Previously at AfterQuery as a Full-Stack Software Engineer – Testing & Evaluation, I engineered TypeScript, React, Node.js, and SQL applications with strict RBAC and validation.",
+            "I earned my B.Sc. in Software Engineering from Dire Dawa University (Jan 2021 – Jan 2026), shipping remote freelance and internship engineering work while studying, and working across both onsite and remote teams since graduating in Jan 2026 — including Qelem Meda Technologies, Addis Ababa City Administration (Civic Eye), and Fanos Tech (Code Enforcement Management System at denb.aacea.gov.et) alongside Soily, Enqu Made, Lib le Lib, and Safeland Cafe."
         ]
     },
     education: {
         institution: "Dire Dawa University",
-        degree: "B.Sc. in Software Engineering (5th-Year Student)",
-        period: "2021 - Present",
+        degree: "B.Sc. in Software Engineering",
+        period: "Jan 2021 - Jan 2026",
         location: "Dire Dawa, Ethiopia",
         highlights: [
-            "Focus: algorithms, databases, distributed systems & software architecture."
+            "Completed B.Sc. in Software Engineering (Jan 2021 – Jan 2026) focusing on algorithms, databases, distributed systems, and software architecture.",
+            "Delivered remote engineering projects as a student (2024 – Jan 2026); working both onsite and remotely since graduation in Jan 2026."
         ]
     },
     certifications: [
         {
-            title: "Freelance Completion Letter",
-            organization: "Addis Ababa City Administration (IT Bureau)",
-            period: "Jan 2026 - Aug 2026",
-            location: "Addis Ababa, Ethiopia",
-            description: "Official completion letter for delivering the Civic Eye city platform."
-        },
-        {
             title: "Internship Certificate & Recommendation",
             organization: "Qelem Meda Technologies",
             period: "Mar 2026 - Sep 2026",
-            location: "Addis Ababa, Ethiopia",
-            description: "Production full-stack delivery with React, Node.js, and PostgreSQL."
+            location: "Onsite · Addis Ababa, Ethiopia",
+            description: "Onsite production full-stack delivery with React, Node.js, and PostgreSQL."
+        },
+        {
+            title: "Freelance Completion Letter",
+            organization: "Addis Ababa City Administration (IT Bureau)",
+            period: "Mar 2026 - Aug 2026",
+            location: "Onsite & Remote · Addis Ababa, Ethiopia",
+            description: "Official completion letter for delivering the Civic Eye city platform."
         },
         {
             title: "Internship Certificate & Recommendation",
             organization: "Zemenay Tech",
             period: "Sep 2025 - Jan 2026",
-            location: "Addis Ababa, Ethiopia",
-            description: "Agile sprint delivery for client web apps in React and Node.js."
+            location: "Remote (While Student) · Addis Ababa, Ethiopia",
+            description: "Remote agile sprint delivery for client web apps in React and Node.js."
         },
         {
             title: "Formal Recommendation Letter",
             organization: "Fanos Tech P.L.C",
             period: "Jan 2024 - Jan 2025",
-            location: "Addis Ababa, Ethiopia",
+            location: "Remote (While Student) · Addis Ababa, Ethiopia",
             description: "Awarded on municipal handover of the Addis Ababa Code Enforcement System."
         },
         {
@@ -105,42 +91,12 @@ export const config = {
             description: "5+ hackathon awards for rapid prototyping and product execution."
         }
     ],
-    services: [
-        {
-            id: "web",
-            title: "Full-Stack Web & Business Systems",
-            subtitle: "Government portals, management dashboards, workflow automation, and relational database systems.",
-            description: "Translating operational workflows into maintainable web software with responsive frontends, secure APIs, role-based access control, and robust relational data architectures.",
-            tools: ["Laravel", "React.js", "Next.js", "Vue.js", "Node.js", "TypeScript", "PostgreSQL", "MySQL"]
-        },
-        {
-            id: "mobile",
-            title: "Cross-Platform Mobile Development",
-            subtitle: "Production mobile apps built with React Native and Expo backed by secure APIs and cloud backends.",
-            description: "Engineering mobile-first user journeys, offline persistence with local caching, state management with Redux Toolkit, and domain invariant testing.",
-            tools: ["React Native", "Expo", "TypeScript", "Redux Toolkit", "Offline Caching", "EAS", "Mobile UI/UX"]
-        },
-        {
-            id: "backend",
-            title: "RESTful APIs & Backend Architecture",
-            subtitle: "Secure, scalable endpoints with Laravel, Node.js, NestJS, Django, and Flask.",
-            description: "Designing bulletproof relational schemas, multi-role authentication boundaries, audit trails, and automated background jobs.",
-            tools: ["Laravel", "Node.js", "NestJS", "Django", "Flask", "PostgreSQL", "Docker", "REST APIs"]
-        },
-        {
-            id: "ai",
-            title: "Applied AI & Computer Vision",
-            subtitle: "Biometric face recognition, OCR extraction, and AI-accelerated engineering.",
-            description: "Integrating intelligent computer vision with OpenCV, face identification pipelines, and leveraging modern AI-assisted tools for rapid, high-integrity development.",
-            tools: ["Python", "OpenCV", "Face Recognition", "Claude AI", "Antigravity", "Codex", "FastAPI"]
-        }
-    ],
     experiences: [
         {
             position: "Software Engineer - Applied AI",
             company: "AfterQuery",
             period: "Nov 2026 - Present",
-            location: "Remote, San Francisco, US",
+            location: "Remote · San Francisco, US",
             description: "Scaling Next.js web and Python desktop data-capturing workflows, high-throughput pipelines (GCP/AWS, Redis, Elasticsearch, Kafka, RabbitMQ), and LLM evaluation / HITL systems with the founding team.",
             responsibilities: [
                 "Built and scaled Next.js web and Python desktop data-capturing workflows",
@@ -153,7 +109,7 @@ export const config = {
             position: "Full-Stack Software Engineer - Testing & Evaluation",
             company: "AfterQuery",
             period: "Aug 2026 - Oct 2026",
-            location: "Remote, San Francisco, US",
+            location: "Remote · San Francisco, US",
             description: "Built full-stack testing and evaluation web apps in TypeScript, React, Node.js, and SQL with RBAC, input validation, and structured error handling.",
             responsibilities: [
                 "Built full-stack testing and evaluation apps with TypeScript, React, Node.js & SQL",
@@ -162,11 +118,23 @@ export const config = {
             technologies: ["TypeScript", "React", "Node.js", "SQL", "REST APIs", "RBAC"]
         },
         {
+            position: "Software Engineering Intern",
+            company: "Qelem Meda Technologies",
+            period: "Mar 2026 - Sep 2026",
+            location: "Onsite · Addis Ababa, Ethiopia",
+            description: "Worked onsite in Addis Ababa shipping production client features using React.js, Node.js, and PostgreSQL in agile sprints; awarded completion certificate and recommendation.",
+            responsibilities: [
+                "Delivered full-stack client features onsite in React.js, Node.js & PostgreSQL",
+                "Completed internship with formal certificate and recommendation letter"
+            ],
+            technologies: ["React.js", "Node.js", "PostgreSQL", "TypeScript", "Agile"]
+        },
+        {
             position: "Fullstack Developer (Freelance)",
             company: "Addis Ababa City Administration (IT Bureau)",
             period: "Mar 2026 - Aug 2026",
-            location: "Addis Ababa, Ethiopia",
-            description: "Delivered Civic Eye, a multi-role GPS & photo-evidence public infrastructure reporting platform built with Laravel, Vue.js, and PostgreSQL.",
+            location: "Onsite & Remote · Addis Ababa, Ethiopia",
+            description: "Collaborated onsite with city officials and remotely to deliver Civic Eye, a multi-role GPS & photo-evidence public infrastructure reporting platform built with Laravel, Vue.js, and PostgreSQL.",
             responsibilities: [
                 "Built Civic Eye with Laravel, Vue.js, PostgreSQL, GPS & photo verification",
                 "Awarded official freelance completion letter upon city handover"
@@ -175,39 +143,27 @@ export const config = {
         },
         {
             position: "Software Engineering Intern",
-            company: "Qelem Meda Technologies",
-            period: "Mar 2026 - Sep 2026",
-            location: "Addis Ababa, Ethiopia",
-            description: "Shipped production client features using React.js, Node.js, and PostgreSQL across agile sprints; awarded completion certificate and recommendation.",
+            company: "Zemenay Tech",
+            period: "Sep 2025 - Jan 2026",
+            location: "Remote (While Student) · Addis Ababa, Ethiopia",
+            description: "Worked remotely while completing my B.Sc. degree to build frontend and backend features for client web apps using React.js and Node.js; awarded certificate and recommendation.",
             responsibilities: [
-                "Delivered full-stack client features in React.js, Node.js & PostgreSQL",
+                "Built UI components and REST endpoints remotely with React.js & Node.js",
                 "Completed internship with formal certificate and recommendation letter"
             ],
-            technologies: ["React.js", "Node.js", "PostgreSQL", "TypeScript", "Agile"]
+            technologies: ["React.js", "Node.js", "Express", "JavaScript", "Agile"]
         },
         {
             position: "Fullstack Developer (Freelance)",
             company: "Fanos Tech P.L.C",
             period: "Jan 2024 - Jan 2025",
-            location: "Addis Ababa, Ethiopia",
-            description: "Built and deployed Addis Ababa's Code Enforcement Management System with Laravel, Filament, offline-first PWA sync, and full audit trails.",
+            location: "Remote (While Student) · Addis Ababa, Ethiopia",
+            description: "Built Addis Ababa's Code Enforcement Management System remotely during university studies using Laravel, Filament, offline-first PWA sync, and full audit trails.",
             responsibilities: [
-                "Built municipal violation tracking & offline-first field sync with Laravel & Filament",
+                "Built municipal violation tracking & offline-first field sync remotely with Laravel & Filament",
                 "Awarded recommendation letter following city acceptance"
             ],
             technologies: ["Laravel", "Filament", "Next.js", "Dexie.js", "PostgreSQL", "Audit Trails"]
-        },
-        {
-            position: "Software Engineering Intern",
-            company: "Zemenay Tech",
-            period: "Sep 2025 - Jan 2026",
-            location: "Addis Ababa, Ethiopia",
-            description: "Developed frontend and backend features for client web apps using React.js and Node.js in an agile team; awarded certificate and recommendation.",
-            responsibilities: [
-                "Built UI components and REST endpoints with React.js & Node.js",
-                "Completed internship with formal certificate and recommendation letter"
-            ],
-            technologies: ["React.js", "Node.js", "Express", "JavaScript", "Agile"]
         }
     ],
     projects: [
@@ -461,8 +417,8 @@ export const config = {
             problem: "Tri-party synchronization between customer orders, kitchen prep times, and driver pickup routes requires seamless real-time state orchestration.",
             solution: "Centralized Redux Toolkit state machine, push notifications via Node.js cloud functions, and real-time order lifecycle tracking.",
             engineeringStory: "Handled asynchronous dispatch transitions and dynamic status notification flows across mobile and desktop clients.",
-            link: "https://github.com/metiinie",
-            github: "https://github.com/metiinie",
+            link: "",
+            github: "",
             liveUrl: ""
         }
     ],
@@ -519,29 +475,5 @@ export const config = {
             details: "Currently advancing through Cybersecurity bootcamps and AppSec labs — pairing vulnerability testing with production RBAC, Argon2id sessions, and data isolation.",
             tools: ["Security Bootcamps", "AppSec & OWASP", "Auth & RBAC", "Argon2id", "API Hardening"]
         }
-    ],
-    skills: {
-        develop: {
-            title: "FULL-STACK & MOBILE ENGINEERING",
-            description: "Web apps, mobile engineering, APIs & municipal systems",
-            details: "3 years of experience developing web applications, mobile apps, RESTful APIs, and business management systems for government and private-sector clients. Building secure, role-based applications that translate complex business requirements into practical, reliable, and user-friendly solutions.",
-            tools: ["JavaScript", "TypeScript", "PHP", "Python", "React.js", "Next.js", "Vue.js", "React Native", "Laravel", "FastAPI", "Node.js", "NestJS", "Django", "PostgreSQL", "Docker"]
-        },
-        design: {
-            title: "APPLIED AI, PIPELINES & GOV PLATFORMS",
-            description: "High-throughput pipelines, LLM evaluations, municipal workflows & CV",
-            details: "Proven track record scaling Applied AI workflows and high-throughput pipelines at AfterQuery alongside delivering Civic Eye and the Code Enforcement Management System for Addis Ababa city bureaus and OpenCV biometric solutions.",
-            tools: ["GCP", "AWS", "Redis", "Elasticsearch", "Kafka", "RabbitMQ", "Filament", "OpenCV", "SQLAlchemy", "Playwright", "Claude AI"]
-        },
-        categories: {
-            languages: ["JavaScript", "TypeScript", "PHP", "Python", "HTML5", "CSS3", "SQL"],
-            frontend: ["React.js", "Next.js", "Vue.js", "React Native", "TailwindCSS", "shadcn/ui", "Bootstrap", "Redux Toolkit"],
-            backend: ["Node.js", "NestJS", "Laravel", "FastAPI", "Django", "Flask", "Express", "REST APIs"],
-            databases: ["PostgreSQL (standard & Neon)", "MySQL", "SQLite", "MongoDB", "Firestore", "Redis", "Elasticsearch"],
-            devops: ["Docker", "GCP", "AWS", "Kafka", "RabbitMQ", "CI/CD pipelines", "Firebase", "IIS", "Vercel", "Render", "Git", "GitHub"],
-            toolsAndAi: ["OpenCV", "SQLAlchemy", "Alembic", "Filament", "Playwright", "Postman", "VS Code", "Claude AI", "Antigravity", "Codex"],
-            humanLanguages: ["English (Professional working proficiency)", "Amharic (Native)"],
-            strengths: ["Problem solving", "Clear communication", "Team collaboration", "Time management", "Adaptability", "Attention to detail", "Continuous learning"]
-        }
-    }
+    ]
 };

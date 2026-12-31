@@ -1,46 +1,50 @@
 .header {
   display: flex;
-  max-width: var(--cMaxWidth);
-  width: var(--cWidth);
+  width: 100%;
   justify-content: space-between;
-  padding: 15px 0px;
+  align-items: center;
+  padding: 14px max(15px, calc((100% - min(var(--cWidth), var(--cMaxWidth))) / 2));
   margin-bottom: -80px;
   box-sizing: border-box;
   position: fixed;
-  left: 50%;
-  transform: translateX(-50%);
+  left: 0;
   top: 0;
   z-index: 9999;
-  pointer-events: none;
-  transition: opacity 0.35s ease, transform 0.35s ease;
+  pointer-events: auto;
+  transition: background-color 0.3s ease, border-color 0.3s ease, padding 0.3s ease;
+  border-bottom: 1px solid transparent;
+}
+
+.header.header-scrolled {
+  background-color: rgba(11, 8, 12, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.header nav {
+  display: flex;
+  align-items: center;
 }
 
 .header ul {
   font-size: 11px;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   margin: 0;
   padding: 0;
   list-style: none;
-  column-gap: 20px;
-  row-gap: 6px;
-  align-items: end;
+  column-gap: 14px;
+  align-items: center;
   pointer-events: auto;
-  transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s ease;
-}
-
-/* Hide ABOUT, WORK, CAREER, CONTACT navs after scrolling down */
-.header.header-scrolled ul {
-  opacity: 0 !important;
-  visibility: hidden !important;
-  transform: translateY(-20px) !important;
-  pointer-events: none !important;
 }
 
 .header ul li {
   margin-left: 0px;
-  letter-spacing: 0.8px;
-  color: #ccc;
+  letter-spacing: 0.6px;
+  color: #eae5ec;
   font-weight: 600;
   cursor: pointer;
   pointer-events: auto;
@@ -58,18 +62,12 @@
   font-weight: 500;
   pointer-events: auto;
   touch-action: manipulation;
-  transition: opacity 0.35s ease, visibility 0.35s ease;
-}
-
-.header.header-scrolled .navbar-connect {
-  opacity: 0 !important;
-  visibility: hidden !important;
-  pointer-events: none !important;
+  transition: opacity 0.25s ease;
 }
 
 .navbar-title {
   font-weight: 700;
-  font-size: 13px;
+  font-size: 14px;
   letter-spacing: 0.2px;
   pointer-events: auto;
   touch-action: manipulation;
@@ -77,15 +75,12 @@
 
 @media only screen and (min-width: 500px) {
   .header {
-    padding: 20px 0px;
+    padding-top: 18px;
+    padding-bottom: 18px;
   }
   .header ul {
-    flex-direction: row;
-    align-items: center;
-    font-size: 14px;
-  }
-  .header ul li {
-    color: #eae5ec;
+    column-gap: 24px;
+    font-size: 13px;
   }
   .navbar-title {
     font-size: 16px;
@@ -100,14 +95,19 @@
 
 @media only screen and (min-width: 1200px) {
   .header {
-    padding: 35px 0px;
+    padding-top: 28px;
+    padding-bottom: 28px;
+  }
+  .header.header-scrolled {
+    padding-top: 14px;
+    padding-bottom: 14px;
   }
   .header ul {
-    column-gap: 80px;
-    font-size: 16px;
+    column-gap: 64px;
+    font-size: 15px;
   }
   .navbar-connect {
-    font-size: 16px;
+    font-size: 15px;
   }
   .navbar-title {
     font-size: 18px;

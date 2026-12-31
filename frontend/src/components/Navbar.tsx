@@ -32,14 +32,13 @@ const Navbar = () => {
     onWindowScroll();
 
     if (window.innerWidth > 768) {
-      // Initialize Lenis smooth scroll on desktop/tablet
       lenis = new Lenis({
-        duration: 1.7,
+        duration: 1.5,
         easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
         orientation: "vertical",
         gestureOrientation: "vertical",
         smoothWheel: true,
-        wheelMultiplier: 1.7,
+        wheelMultiplier: 1.5,
         touchMultiplier: 2,
         infinite: false,
       });
@@ -49,12 +48,7 @@ const Navbar = () => {
         ScrollTrigger.update();
       });
 
-      // Start paused on desktop where 3D loader runs; start immediately on tablet
-      if (window.innerWidth > 1024) {
-        lenis.stop();
-      } else {
-        lenis.start();
-      }
+      lenis.start();
 
       function raf(time: number) {
         lenis?.raf(time);
@@ -65,7 +59,6 @@ const Navbar = () => {
       lenis = null;
     }
 
-    // Handle navigation links on all devices (desktop, tablet, and mobile phone)
     const links = document.querySelectorAll(".header ul a");
     const clickHandlers: Array<{ el: HTMLAnchorElement; fn: (e: Event) => void }> = [];
 
@@ -82,7 +75,7 @@ const Navbar = () => {
         if (window.innerWidth > 768 && lenis) {
           lenis.scrollTo(target, {
             offset: 0,
-            duration: 1.5,
+            duration: 1.2,
           });
         } else {
           target.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -107,10 +100,25 @@ const Navbar = () => {
     };
   }, []);
 
+  const handleScrollTop = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    if (window.innerWidth > 768 && lenis) {
+      lenis.scrollTo(0, { duration: 1.2 });
+    } else {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
+
   return (
     <>
-      <div className={`header ${isScrolled ? "header-scrolled" : ""}`}>
-        <a href="/#" className="navbar-title" data-cursor="disable">
+      <header className={`header ${isScrolled ? "header-scrolled" : ""}`}>
+        <a
+          href="#landingDiv"
+          onClick={handleScrollTop}
+          className="navbar-title"
+          data-cursor="disable"
+          aria-label="Scroll to top"
+        >
           {config.developer.initials}
         </a>
         <a
@@ -120,29 +128,31 @@ const Navbar = () => {
         >
           {config.contact.email}
         </a>
-        <ul>
-          <li>
-            <a data-href="#about" href="#about">
-              <HoverLinks text="ABOUT" />
-            </a>
-          </li>
-          <li>
-            <a data-href="#work" href="#work">
-              <HoverLinks text="WORK" />
-            </a>
-          </li>
-          <li>
-            <a data-href="#career" href="#career">
-              <HoverLinks text="CAREER" />
-            </a>
-          </li>
-          <li>
-            <a data-href="#contact" href="#contact">
-              <HoverLinks text="CONTACT" />
-            </a>
-          </li>
-        </ul>
-      </div>
+        <nav aria-label="Primary navigation">
+          <ul>
+            <li>
+              <a data-href="#about" href="#about">
+                <HoverLinks text="ABOUT" />
+              </a>
+            </li>
+            <li>
+              <a data-href="#work" href="#work">
+                <HoverLinks text="WORK" />
+              </a>
+            </li>
+            <li>
+              <a data-href="#career" href="#career">
+                <HoverLinks text="CAREER" />
+              </a>
+            </li>
+            <li>
+              <a data-href="#contact" href="#contact">
+                <HoverLinks text="CONTACT" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </header>
 
       <div className="landing-circle1"></div>
       <div className="landing-circle2"></div>

@@ -1,4 +1,4 @@
-import { PropsWithChildren, useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import About from "./About";
 import Career from "./Career";
 import Contact from "./Contact";
@@ -10,26 +10,41 @@ import WhatIDo from "./WhatIDo";
 import Work from "./Work";
 import TechStackNew from "./TechStackNew";
 import CallToAction from "./CallToAction";
-import setSplitText from "./utils/splitText";
+import setSplitText, { cleanupSplitText } from "./utils/splitText";
+import { cleanupTimelines } from "./utils/GsapScroll";
 
-const MainContainer = ({ children }: PropsWithChildren) => {
+const CharacterModel = lazy(() => import("./Character"));
+
+const MainContainer = () => {
   const [isDesktopView, setIsDesktopView] = useState<boolean>(
-    window.innerWidth > 1024
-  );
-  const [isMobile, setIsMobile] = useState<boolean>(
-    window.innerWidth <= 768
+    () => window.innerWidth > 1024
   );
 
   useEffect(() => {
+    setSplitText();
+
+    let resizeTimer: ReturnType<typeof setTimeout> | undefined;
+    let lastWidth = window.innerWidth;
+
     const resizeHandler = () => {
-      setSplitText();
-      setIsDesktopView(window.innerWidth > 1024);
-      setIsMobile(window.innerWidth <= 768);
+      const nextWidth = window.innerWidth;
+      setIsDesktopView(nextWidth > 1024);
+
+      if (Math.abs(nextWidth - lastWidth) < 2) return;
+      lastWidth = nextWidth;
+
+      if (resizeTimer) clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        setSplitText();
+      }, 150);
     };
-    resizeHandler();
+
     window.addEventListener("resize", resizeHandler);
     return () => {
+      if (resizeTimer) clearTimeout(resizeTimer);
       window.removeEventListener("resize", resizeHandler);
+      cleanupSplitText();
+      cleanupTimelines();
     };
   }, []);
 
@@ -38,9 +53,13 @@ const MainContainer = ({ children }: PropsWithChildren) => {
       <Cursor />
       <Navbar />
       <SocialIcons />
-      {isDesktopView && !isMobile && children}
+      {isDesktopView && (
+        <Suspense fallback={null}>
+          <CharacterModel />
+        </Suspense>
+      )}
       <div className="container-main">
-        <Landing>{!isDesktopView && !isMobile && children}</Landing>
+        <Landing />
         <About />
         <WhatIDo />
         <Career />

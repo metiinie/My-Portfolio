@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import "./styles/Loading.css";
-import { useLoading } from "../context/LoadingProvider";
-
+import { useLoading } from "../context/LoadingContext";
 import Marquee from "react-fast-marquee";
 import { config } from "../config";
 
@@ -67,10 +66,10 @@ const Loading = ({ percent }: { percent: number }) => {
   return (
     <>
       <div className="loading-header">
-        <a href="/#" className="loader-title" data-cursor="disable">
+        <span className="loader-title" data-cursor="disable">
           {config.developer.fullName}
-        </a>
-        <div className={`loaderGame ${clicked && "loader-out"}`}>
+        </span>
+        <div className={`loaderGame ${clicked ? "loader-out" : ""}`}>
           <div className="loaderGame-container">
             <div className="loaderGame-in">
               {[...Array(27)].map((_, index) => (
@@ -91,12 +90,21 @@ const Loading = ({ percent }: { percent: number }) => {
           </Marquee>
         </div>
         <div
-          className={`loading-wrap ${clicked && "loading-clicked"}`}
-          onMouseMove={(e) => handleMouseMove(e)}
+          className={`loading-wrap ${clicked ? "loading-clicked" : ""}`}
+          onMouseMove={handleMouseMove}
           onClick={() => setIsLoaded(true)}
+          role="button"
+          tabIndex={0}
+          aria-label="Skip loading screen"
+          onKeyDown={(e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              setIsLoaded(true);
+            }
+          }}
         >
           <div className="loading-hover"></div>
-          <div className={`loading-button ${loaded && "loading-complete"}`}>
+          <div className={`loading-button ${loaded ? "loading-complete" : ""}`}>
             <div className="loading-container">
               <div className="loading-content">
                 <div className="loading-content-in">
@@ -116,62 +124,3 @@ const Loading = ({ percent }: { percent: number }) => {
 };
 
 export default Loading;
-
-export const setProgress = (setLoading: (value: number) => void) => {
-  let percent: number = 0;
-  let isDestroyed = false;
-
-  let interval = setInterval(() => {
-    if (isDestroyed) {
-      clearInterval(interval);
-      return;
-    }
-    if (percent < 75) {
-      const step = Math.floor(Math.random() * 4) + 5;
-      percent = Math.min(percent + step, 75);
-      setLoading(percent);
-    } else if (percent < 95) {
-      percent = percent + 2;
-      setLoading(percent);
-    } else {
-      clearInterval(interval);
-    }
-  }, 25);
-
-  function clear() {
-    clearInterval(interval);
-    if (!isDestroyed) {
-      setLoading(100);
-    }
-  }
-
-  function destroy() {
-    isDestroyed = true;
-    clearInterval(interval);
-  }
-
-  function loaded() {
-    return new Promise<number>((resolve) => {
-      clearInterval(interval);
-      if (isDestroyed) {
-        resolve(100);
-        return;
-      }
-      interval = setInterval(() => {
-        if (isDestroyed) {
-          clearInterval(interval);
-          resolve(100);
-          return;
-        }
-        if (percent < 100) {
-          percent = Math.min(percent + 10, 100);
-          setLoading(percent);
-        } else {
-          clearInterval(interval);
-          resolve(percent);
-        }
-      }, 10);
-    });
-  }
-  return { loaded, percent, clear, destroy };
-};

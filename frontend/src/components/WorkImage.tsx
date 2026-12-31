@@ -6,13 +6,10 @@ interface Props {
   image: string;
   images?: string[];
   alt?: string;
-  video?: string;
   link?: string;
 }
 
 const WorkImage = (props: Props) => {
-  const [isVideo, setIsVideo] = useState(false);
-  const [video, setVideo] = useState("");
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isHovered, setIsHovered] = useState(false);
   const touchStartX = useRef<number | null>(null);
@@ -29,22 +26,6 @@ const WorkImage = (props: Props) => {
     }, 3200);
     return () => clearInterval(timer);
   }, [hasMultiple, isHovered, slides.length]);
-
-  const handleMouseEnter = async () => {
-    setIsHovered(true);
-    if (props.video) {
-      setIsVideo(true);
-      const response = await fetch(`src/assets/${props.video}`);
-      const blob = await response.blob();
-      const blobUrl = URL.createObjectURL(blob);
-      setVideo(blobUrl);
-    }
-  };
-
-  const handleMouseLeave = () => {
-    setIsHovered(false);
-    setIsVideo(false);
-  };
 
   const goPrev = (e: React.MouseEvent) => {
     e.preventDefault();
@@ -91,9 +72,6 @@ const WorkImage = (props: Props) => {
             loading="lazy"
             decoding="async"
           />
-          {isVideo && (
-            <video src={video} autoPlay muted playsInline loop></video>
-          )}
         </div>
       );
     }
@@ -179,14 +157,14 @@ const WorkImage = (props: Props) => {
           <a
             className={`work-image-in ${hasMultiple ? "has-carousel" : ""}`}
             href={props.link}
-            onMouseEnter={handleMouseEnter}
-            onMouseLeave={handleMouseLeave}
+            onMouseEnter={() => setIsHovered(true)}
+            onMouseLeave={() => setIsHovered(false)}
             target="_blank"
             rel="noopener noreferrer"
-            data-cursor={"disable"}
+            data-cursor="disable"
           >
             <div className="work-link">
-              <MdArrowOutward />
+              <MdArrowOutward aria-hidden="true" />
             </div>
             {renderMediaContent()}
           </a>
@@ -194,12 +172,12 @@ const WorkImage = (props: Props) => {
           <Link
             className={`work-image-in ${hasMultiple ? "has-carousel" : ""}`}
             to={props.link}
-            onMouseEnter={handleMouseEnter}
-            onMouseLeave={handleMouseLeave}
-            data-cursor={"disable"}
+            onMouseEnter={() => setIsHovered(true)}
+            onMouseLeave={() => setIsHovered(false)}
+            data-cursor="disable"
           >
             <div className="work-link">
-              <MdArrowOutward />
+              <MdArrowOutward aria-hidden="true" />
             </div>
             {renderMediaContent()}
           </Link>
@@ -207,9 +185,9 @@ const WorkImage = (props: Props) => {
       ) : (
         <div
           className={`work-image-in ${hasMultiple ? "has-carousel" : ""}`}
-          onMouseEnter={handleMouseEnter}
-          onMouseLeave={handleMouseLeave}
-          data-cursor={"disable"}
+          onMouseEnter={() => setIsHovered(true)}
+          onMouseLeave={() => setIsHovered(false)}
+          data-cursor="disable"
         >
           {renderMediaContent()}
         </div>

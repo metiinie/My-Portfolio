@@ -6,6 +6,7 @@ import chatHandler from './api/chat.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+const MAX_BODY_BYTES = 64 * 1024;
 
 // Load .env if present
 const envPath = path.join(__dirname, '.env');
@@ -26,10 +27,19 @@ if (fs.existsSync(envPath)) {
 }
 
 const PORT = process.env.PORT || 3001;
+const ALLOWED_ORIGINS = (process.env.ALLOWED_ORIGIN || '')
+  .split(',')
+  .map((o) => o.trim())
+  .filter(Boolean);
 
 const server = http.createServer(async (req, res) => {
-  // CORS headers
-  res.setHeader('Access-Control-Allow-Origin', '*');
+  const origin = req.headers.origin;
+  if (ALLOWED_ORIGINS.length === 0) {
+    res.setHeader('Access-Control-Allow-Origin', '*');
+  } else if (origin && ALLOWED_ORIGINS.includes(origin)) {
+    res.setHeader('Access-Control-Allow-Origin', origin);
+    res.setHeader('Vary', 'Origin');
+  }
   res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
 
@@ -43,9 +53,22 @@ const server = http.createServer(async (req, res) => {
 
   if (url.pathname === '/api/chat') {
     let rawBody = '';
+    let byteCount = 0;
+    let aborted = false;
+
     for await (const chunk of req) {
+      byteCount += chunk.length;
+      if (byteCount > MAX_BODY_BYTES) {
+        aborted = true;
+        res.writeHead(413, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ error: 'Request payload too large' }));
+        req.destroy();
+        break;
+      }
       rawBody += chunk;
     }
+
+    if (aborted) return;
 
     let parsedBody = {};
     if (rawBody) {
@@ -90,4 +113,3 @@ const server = http.createServer(async (req, res) => {
 server.listen(PORT, () => {
   console.log(`Backend server running on http://localhost:${PORT}`);
 });
-

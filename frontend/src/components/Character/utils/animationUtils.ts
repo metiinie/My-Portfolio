@@ -3,8 +3,8 @@ import { GLTF } from "three-stdlib";
 import { eyebrowBoneNames, typingBoneNames } from "../../../data/boneData";
 
 const setAnimations = (gltf: GLTF) => {
-  let character = gltf.scene;
-  let mixer = new THREE.AnimationMixer(character);
+  const character = gltf.scene;
+  const mixer = new THREE.AnimationMixer(character);
   if (gltf.animations) {
     const introClip = gltf.animations.find(
       (clip) => clip.name === "introAnimation"
@@ -19,23 +19,20 @@ const setAnimations = (gltf: GLTF) => {
     clipNames.forEach((name) => {
       const clip = THREE.AnimationClip.findByName(gltf.animations, name);
       if (clip) {
-        const action = mixer?.clipAction(clip);
-        action!.play();
-        action!.timeScale = 1.2;
-      } else {
-        console.error(`Animation "${name}" not found`);
+        const action = mixer.clipAction(clip);
+        action.play();
+        action.timeScale = 1.2;
       }
     });
-    let typingAction: THREE.AnimationAction | null = null;
-    typingAction = createBoneAction(gltf, mixer, "typing", typingBoneNames);
+    const typingAction = createBoneAction(gltf, mixer, "typing", typingBoneNames);
     if (typingAction) {
       typingAction.enabled = true;
       typingAction.play();
       typingAction.timeScale = 1.2;
     }
-    // Immediately evaluate bone transforms at t=0 so the mesh never renders in a T-pose
     mixer.update(0);
   }
+
   function startIntro() {
     const introClip = gltf.animations.find(
       (clip) => clip.name === "introAnimation"
@@ -53,9 +50,10 @@ const setAnimations = (gltf: GLTF) => {
       }
     }, 2500);
   }
-  function hover(gltf: GLTF, hoverDiv: HTMLDivElement) {
-    let eyeBrowUpAction = createBoneAction(
-      gltf,
+
+  function hover(gltfArg: GLTF, hoverDiv: HTMLDivElement) {
+    const eyeBrowUpAction = createBoneAction(
+      gltfArg,
       mixer,
       "browup",
       eyebrowBoneNames
@@ -89,6 +87,7 @@ const setAnimations = (gltf: GLTF) => {
       hoverDiv.removeEventListener("mouseleave", onLeaveFace);
     };
   }
+
   return { mixer, startIntro, hover };
 };
 
@@ -98,14 +97,12 @@ const createBoneAction = (
   clip: string,
   boneNames: string[]
 ): THREE.AnimationAction | null => {
-  const AnimationClip = THREE.AnimationClip.findByName(gltf.animations, clip);
-  if (!AnimationClip) {
-    console.error(`Animation "${clip}" not found in GLTF file.`);
+  const animationClip = THREE.AnimationClip.findByName(gltf.animations, clip);
+  if (!animationClip) {
     return null;
   }
 
-  const filteredClip = filterAnimationTracks(AnimationClip, boneNames);
-
+  const filteredClip = filterAnimationTracks(animationClip, boneNames);
   return mixer.clipAction(filteredClip);
 };
 

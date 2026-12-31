@@ -5,13 +5,14 @@ import {
   FaXTwitter,
 } from "react-icons/fa6";
 import "./styles/SocialIcons.css";
-import { TbNotes } from "react-icons/tb";
 import { useEffect } from "react";
-import HoverLinks from "./HoverLinks";
 import { config } from "../config";
 
 const SocialIcons = () => {
   useEffect(() => {
+    const mediaQuery = window.matchMedia("(min-width: 900px) and (pointer: fine)");
+    if (!mediaQuery.matches) return;
+
     const social = document.getElementById("social");
     if (!social) return;
 
@@ -28,17 +29,6 @@ const SocialIcons = () => {
       let mouseY = rect.height / 2;
       let currentX = 0;
       let currentY = 0;
-      let rafId = 0;
-
-      const updatePosition = () => {
-        currentX += (mouseX - currentX) * 0.1;
-        currentY += (mouseY - currentY) * 0.1;
-
-        link.style.setProperty("--siLeft", `${currentX}px`);
-        link.style.setProperty("--siTop", `${currentY}px`);
-
-        rafId = requestAnimationFrame(updatePosition);
-      };
 
       const onMouseMove = (e: MouseEvent) => {
         const liveRect = elem.getBoundingClientRect();
@@ -57,11 +47,7 @@ const SocialIcons = () => {
       document.addEventListener("mousemove", onMouseMove);
       mouseHandlers.push(onMouseMove);
 
-      rafId = requestAnimationFrame(updatePosition);
-      rafIds.push(rafId);
-
-      // Ensure latest rafId is cancelled on unmount
-      elem.dataset.rafIdx = String(rafIds.length - 1);
+      const idx = rafIds.length;
       const trackedUpdate = () => {
         currentX += (mouseX - currentX) * 0.1;
         currentY += (mouseY - currentY) * 0.1;
@@ -69,10 +55,9 @@ const SocialIcons = () => {
         link.style.setProperty("--siLeft", `${currentX}px`);
         link.style.setProperty("--siTop", `${currentY}px`);
 
-        rafIds[Number(elem.dataset.rafIdx)] = requestAnimationFrame(trackedUpdate);
+        rafIds[idx] = requestAnimationFrame(trackedUpdate);
       };
-      cancelAnimationFrame(rafId);
-      rafIds[Number(elem.dataset.rafIdx)] = requestAnimationFrame(trackedUpdate);
+      rafIds.push(requestAnimationFrame(trackedUpdate));
     });
 
     return () => {
@@ -85,32 +70,46 @@ const SocialIcons = () => {
     <div className="icons-section">
       <div className="social-icons" data-cursor="icons" id="social">
         <span>
-          <a href={config.contact.github} target="_blank" rel="noopener noreferrer">
-            <FaGithub />
+          <a
+            href={config.contact.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub profile"
+          >
+            <FaGithub aria-hidden="true" />
           </a>
         </span>
         <span>
-          <a href={config.contact.linkedin} target="_blank" rel="noopener noreferrer">
-            <FaLinkedinIn />
+          <a
+            href={config.contact.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn profile"
+          >
+            <FaLinkedinIn aria-hidden="true" />
           </a>
         </span>
         <span>
-          <a href={config.contact.twitter} target="_blank" rel="noopener noreferrer">
-            <FaXTwitter />
+          <a
+            href={config.contact.twitter}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="X (Twitter) profile"
+          >
+            <FaXTwitter aria-hidden="true" />
           </a>
         </span>
         <span>
-          <a href={config.contact.instagram} target="_blank" rel="noopener noreferrer">
-            <FaInstagram />
+          <a
+            href={config.contact.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram profile"
+          >
+            <FaInstagram aria-hidden="true" />
           </a>
         </span>
       </div>
-      <a className="resume-button" href="/resume.pdf" target="_blank" rel="noopener noreferrer">
-        <HoverLinks text="RESUME" />
-        <span>
-          <TbNotes />
-        </span>
-      </a>
     </div>
   );
 };

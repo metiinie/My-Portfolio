@@ -11,9 +11,28 @@ gsap.registerPlugin(ScrollTrigger);
 
 const handleRefresh = () => setSplitText();
 
+export function cleanupSplitText() {
+  ScrollTrigger.removeEventListener("refresh", handleRefresh);
+  document.querySelectorAll<ParaElement>(".para, .title").forEach((el) => {
+    if (el.anim) {
+      el.anim.scrollTrigger?.kill();
+      el.anim.kill();
+      el.anim = undefined;
+    }
+    if (el.split) {
+      el.split.revert();
+      el.split = undefined;
+    }
+  });
+}
+
 export default function setSplitText() {
   ScrollTrigger.config({ ignoreMobileResize: true });
-  if (window.innerWidth < 900) return;
+  if (window.innerWidth < 900) {
+    cleanupSplitText();
+    return;
+  }
+
   const paras: NodeListOf<ParaElement> = document.querySelectorAll(".para");
   const titles: NodeListOf<ParaElement> = document.querySelectorAll(".title");
 
@@ -49,6 +68,7 @@ export default function setSplitText() {
       }
     );
   });
+
   titles.forEach((title: ParaElement) => {
     if (title.anim) {
       title.anim.progress(1).kill();

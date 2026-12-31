@@ -150,6 +150,26 @@
   opacity: 1;
 }
 
+.tech-glyph-fallback {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  border: 1px solid rgba(194, 164, 255, 0.35);
+  background: rgba(255, 255, 255, 0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  filter: grayscale(100%) brightness(1.25);
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.techstack-item:hover .tech-glyph-fallback {
+  filter: none;
+}
+
 .techstack-item span {
   font-size: 9px;
   color: rgba(255, 255, 255, 0.7);
