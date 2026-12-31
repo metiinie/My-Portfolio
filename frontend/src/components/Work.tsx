@@ -68,51 +68,56 @@ const Work = () => {
         <div className="work-flex">
           {config.projects.slice(0, 6).map((project, index) => (
             <div className="work-box" key={project.id}>
-              <div className="work-info">
-                <div className="work-title">
-                  <h3>{String(index + 1).padStart(2, "0")}</h3>
-
-                  <div>
-                    <h4>{project.title}</h4>
-                    {project.statusBadge && (
-                      <span className="work-status-badge">{project.statusBadge}</span>
-                    )}
-                    <p>{project.category}</p>
-                  </div>
-                </div>
-                <h4>Tools and features</h4>
-                <p>{project.technologies}</p>
-                <div className="work-action-row">
-                  {project.github && (
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="work-action-tag"
-                      data-cursor="disable"
-                    >
-                      GitHub Repo ↗
-                    </a>
-                  )}
-                  {project.liveUrl && (
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="work-action-tag work-action-tag-live"
-                      data-cursor="disable"
-                    >
-                      Live Demo ↗
-                    </a>
-                  )}
-                </div>
-              </div>
               <WorkImage
                 image={project.image}
                 images={(project as { images?: string[] }).images}
                 alt={project.title}
                 link={project.link}
               />
+              <div className="work-info">
+                <div className="work-title">
+                  <h3>{String(index + 1).padStart(2, "0")}</h3>
+                  <div>
+                    <h4>{project.title}</h4>
+                    {project.statusBadge && (
+                      <span className="work-status-badge">{project.statusBadge}</span>
+                    )}
+                  </div>
+                </div>
+                <div className="work-stack-pills">
+                  {project.category.split("·").map((tag, tIdx) => (
+                    <span key={tIdx} className="work-stack-pill">
+                      {tag.trim()}
+                    </span>
+                  ))}
+                </div>
+                {(project.liveUrl || project.github) && (
+                  <div className="work-action-row">
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="work-action-tag work-action-tag-live"
+                        data-cursor="disable"
+                      >
+                        Live Site ↗
+                      </a>
+                    )}
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="work-action-tag"
+                        data-cursor="disable"
+                      >
+                        GitHub ↗
+                      </a>
+                    )}
+                  </div>
+                )}
+              </div>
             </div>
           ))}
           {/* See All Works Button */}

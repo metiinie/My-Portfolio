@@ -52,6 +52,8 @@ Education:
 - Dire Dawa University (2021 - Present): Currently a 5th-year Software Engineering student pursuing a B.Sc. in Software Engineering. Developed strong foundations in algorithms, database engineering, system design, and software architecture.
 
 Professional Experience:
+- Software Engineer - Applied AI | AfterQuery (Nov 2026 - Present, Remote, San Francisco, US): Building and scaling complex data-capturing workflows across web (Next.js) and desktop (Python), architecting high-throughput low-latency data pipelines with GCP/AWS serverless cloud functions, Redis, Elasticsearch, Kafka, and RabbitMQ, and working on LLM evaluations and human-in-the-loop AI workflows alongside the founding team.
+- Full-Stack Software Engineer - Testing & Evaluation | AfterQuery (Aug 2026 - Oct 2026, Remote, San Francisco, US): Engineered full-stack applications and testing/evaluation workflows using TypeScript, React, Node.js, SQL, and REST APIs; translated ambiguous requirements into data models, authentication, evaluation workflows, business logic, input validation, RBAC, and structured error handling.
 - Fullstack Developer (Freelance) | Addis Ababa City Administration, Innovation & Technology Development Bureau (Mar 2026 - Aug 2026): Designed and delivered Civic Eye, an evidence-first public infrastructure reporting platform with photo and GPS geotagging, built with Laravel, Vue.js, PostgreSQL, and RESTful API backend. Collaborated directly with city officials; awarded an official freelance completion letter.
 - Software Engineering Intern | Qelem Meda Technologies (Mar 2026 - Sep 2026): Contributed production fullstack features using React.js, Node.js, and PostgreSQL in an agile team. Awarded completion certificate and recommendation letter.
 - Fullstack Developer (Freelance) | Fanos Tech P.L.C (Jan 2024 - Jan 2025): Built the municipal Code Enforcement Management System for the Addis Ababa city government using Laravel and Filament, digitizing urban violation tracking with full audit trails. Received formal recommendation letter.
@@ -66,24 +68,26 @@ Certifications:
 
 Technical Skills:
 - Languages: JavaScript, TypeScript, PHP, Python, HTML5, CSS3, SQL
-- Frontend: React.js, Next.js, Vue.js, React Native, Bootstrap, Redux Toolkit
-- Backend: Node.js, NestJS, Laravel, Django, Flask, REST APIs
-- Databases: PostgreSQL (standard and Neon serverless), MySQL, MongoDB, Firestore
-- DevOps & Cloud: Docker, CI/CD pipelines, Firebase, IIS, Vercel, Render
-- Tools: Git, Postman, Visual Studio Code, Filament, OpenCV
-- AI-Assisted Tools: Claude AI, Antigravity, Codex
+- Frontend: React.js, Next.js, Vue.js, React Native, Tailwind CSS, shadcn/ui, Bootstrap, Redux Toolkit
+- Backend: Node.js, NestJS, Laravel, FastAPI, Django, Flask, SQLAlchemy, Alembic, REST APIs
+- Databases & Messaging: PostgreSQL (standard and Neon serverless), MySQL, SQLite, MongoDB, Firestore, Redis, Elasticsearch, Kafka, RabbitMQ
+- DevOps & Cloud: Docker, GCP, AWS, Serverless Cloud Functions, CI/CD pipelines, Firebase, IIS, Vercel, Render
+- Tools: Git, Postman, Visual Studio Code, Filament, OpenCV, Playwright
+- AI-Assisted & Applied AI: LLM Evaluations, Human-in-the-Loop (HITL) Systems, Claude AI, Antigravity, Codex
 
 Projects:
-- Civic Eye: community-driven public infrastructure reporting platform for Addis Ababa City Administration (Laravel, Vue.js, PostgreSQL).
-- Code Enforcement Management System (ICAMS / Denb): government platform digitizing urban code enforcement for Addis Ababa (Laravel, Filament, Next.js, PWA, Dexie.js offline-first).
-- Safeland Cafe: complete role-based QR code restaurant ordering platform in Hawassa, Ethiopia (Next.js, Node.js, WebSockets, PostgreSQL, real-time KDS & waiter dashboards).
-- WOOD CARVO: bespoke furniture workshop showcase in Addis Ababa with trilingual localization (EN, AM, OM), Django 5 DRF backend, Next.js frontend, Telegram broadcast, and WhatsApp inquiry.
-- Ethiopian Farmers Market Platform: facilitated B2B marketplace connecting farmers directly with business buyers (restaurants, hotels, wholesalers, exporters), structuring transactions and recorded fulfillment.
-- Edmealem Ejigu Business Group: professional B2B corporate web portal for an Ethiopian trading and investment conglomerate across industrial imports, agricultural exports, logistics, and hospitality (https://edmialem-ejigu.vercel.app/).
-- Face Recognition-Based Attendance System: biometric employee attendance system using Python and OpenCV facial recognition with administrative management dashboard.
+- Code Enforcement Management System (ICAMS / Denb): deployed live government platform digitizing urban code enforcement for Addis Ababa (Laravel, Filament, Next.js, PWA, Dexie.js offline-first) — Live: https://denb.aacea.gov.et/ | GitHub: https://github.com/metiinie/Code-Enforcement
+- Soily: plot-level agricultural decision-support AI agent for smallholder farmers; remembers each plot, recommends seasonal actions, explains why in English/Amharic/Afaan Oromo, and uses harvest records only for plot analytics and validated agronomic feedback (Next.js App Router PWA, Tailwind CSS, Leaflet OSM, EN/AM/OM i18n, Playwright E2E, Python AI agent & agronomy rules backend, SQLite) — https://github.com/metiinie/Soily-Ai
+- Enqu Made: mobile-first marketplace for Ethiopian handmade art and crafts where verified artisans list products, customers browse/pay/track orders, admins verify/moderate/refund/pay out, with a Best-selling Artisans leaderboard in Africa/Addis_Ababa time (Next.js App Router TypeScript, Tailwind + shadcn/ui, FastAPI Python 3.12, PostgreSQL + SQLAlchemy 2.0 + Alembic, Argon2id cookie sessions, provider-agnostic payments, Cloudinary/S3) — Live: https://enqu-made.vercel.app/ | GitHub: https://github.com/metiinie/Enqu_Made
 - Lib le Lib: privacy-first mobile support and connection platform for people living with HIV (React Native, NestJS, PostgreSQL).
-- Multi-Vendor Food Delivery Platform: real-time multi-role logistics platform connecting customers, drivers, and restaurant kitchens (React, Redux Toolkit, Cloud Functions).
+- Civic Eye: community-driven public infrastructure reporting platform for Addis Ababa City Administration (Laravel, Vue.js, PostgreSQL).
+- Safeland Cafe: complete role-based QR code restaurant ordering platform in Hawassa, Ethiopia (Next.js, Node.js, WebSockets, PostgreSQL, real-time KDS & waiter dashboards).
+- Ethiopian Farmers Market Platform: facilitated B2B marketplace connecting farmers directly with business buyers (restaurants, hotels, wholesalers, exporters), structuring transactions and recorded fulfillment.
+- Face Recognition-Based Attendance System: biometric employee attendance system using Python and OpenCV facial recognition with administrative management dashboard.
 - Unique Equb: mobile-first digital management system for traditional rotating savings groups (React Native, Expo, TypeScript, Jest).
+- WOOD CARVO: bespoke furniture workshop showcase in Addis Ababa with trilingual localization (EN, AM, OM), Django 5 DRF backend, Next.js frontend, Telegram broadcast, and WhatsApp inquiry.
+- Edmealem Ejigu Business Group: professional B2B corporate web portal for an Ethiopian trading and investment conglomerate across industrial imports, agricultural exports, logistics, and hospitality (https://edmialem-ejigu.vercel.app/).
+- Multi-Vendor Food Delivery Platform: real-time multi-role logistics platform connecting customers, drivers, and restaurant kitchens (React, Redux Toolkit, Cloud Functions).
 
 Contact & Links:
 - Email: abumahilkerim@gmail.com
@@ -109,11 +113,20 @@ const getClientPersonaFallback = (query: string): string => {
   if (/^(hi|hello|hey|greetings|selam)/i.test(q)) {
     return "Hello! I'm Awol Ibrahim Ayalew 👋 Full-Stack Web and Cross-Platform Mobile Developer based in Addis Ababa. Feel free to ask me about my projects, my tech stack, or make a move on the chess board!";
   }
-  if (/project|portfolio|work|civic|code|safe|wood|farm/i.test(q)) {
-    return "Some of my featured projects include **Civic Eye** (public infrastructure reporting platform for the Addis Ababa City Administration), a municipal **Code Enforcement Management System** (Laravel & offline-first PWA), **Safeland Cafe** (QR ordering & real-time KDS), and **WOOD CARVO** (trilingual bespoke furniture platform). Click 'See All Works' on the portfolio to explore them all!";
+  if (/soily|plot|agronom/i.test(q)) {
+    return "**Soily** is my plot-level agricultural decision-support AI agent for smallholder farmers. It remembers each plot, recommends seasonal actions, explains why in English, Amharic, or Afaan Oromo, and learns from harvest records without auto-modifying validated agronomic rules — built with a Next.js App Router PWA, Tailwind CSS, Leaflet OSM, Playwright, and a Python + SQLite backend. Repo: https://github.com/metiinie/Soily-Ai";
   }
-  if (/skill|stack|technolog|react|vue|laravel|django|python|node/i.test(q)) {
-    return "My primary tech stack covers React, Next.js, Vue.js, React Native, TypeScript, Node.js, NestJS, Laravel, Django, PostgreSQL, and Docker. I specialize in building secure, role-based business systems and high-performance web applications.";
+  if (/enku|enqu|artisan|craft/i.test(q)) {
+    return "**Enqu Made** is a mobile-first marketplace for Ethiopian handmade art and crafts with verified artisans, order tracking, admin payouts/refunds, and an Africa/Addis_Ababa Best-selling Artisans leaderboard — built with Next.js App Router (TypeScript), Tailwind + shadcn/ui, FastAPI (Python 3.12), PostgreSQL + SQLAlchemy 2.0 + Alembic, and Argon2id cookie sessions. Live: https://enqu-made.vercel.app/ · GitHub: https://github.com/metiinie/Enqu_Made";
+  }
+  if (/experience|career|job|afterquery/i.test(q)) {
+    return "I currently work remotely as a **Software Engineer - Applied AI** at **AfterQuery** (San Francisco, US), where I previously served as a **Full-Stack Software Engineer - Testing & Evaluation**, scaling Next.js/Python data-capturing workflows, high-throughput pipelines (GCP/AWS, Redis, Elasticsearch, Kafka, RabbitMQ), and testing/evaluation systems, alongside past municipal and client engagements in Ethiopia.";
+  }
+  if (/project|portfolio|work|civic|code|safe|wood|farm/i.test(q)) {
+    return "Some of my featured projects include **Code Enforcement Management System (ICAMS / Denb)** (deployed live at https://denb.aacea.gov.et/), **Soily** (plot-level Python AI agronomy agent), **Enqu Made** (Ethiopian handmade crafts marketplace in FastAPI & Next.js), **Lib le Lib** (privacy-first healthcare support app), **Civic Eye** (Addis Ababa infrastructure platform), and **Safeland Cafe**. Click 'See All Works' on the portfolio to explore them all!";
+  }
+  if (/skill|stack|technolog|react|vue|laravel|django|fastapi|python|node/i.test(q)) {
+    return "My primary tech stack covers React, Next.js, Vue.js, React Native, TypeScript, Python (FastAPI, Django), Node.js, NestJS, Laravel, PostgreSQL, Redis, Elasticsearch, Kafka, RabbitMQ, GCP/AWS, and Docker. I specialize in Applied AI workflows, high-throughput pipelines, and secure role-based systems.";
   }
   if (/contact|email|phone|hire|reach/i.test(q)) {
     return "You can reach me directly at abumahilkerim@gmail.com or by phone at +251 918 982 161. You can also connect with me on LinkedIn (linkedin.com/in/awolbuilds) or GitHub (github.com/metiinie).";
@@ -121,7 +134,7 @@ const getClientPersonaFallback = (query: string): string => {
   if (/chess|engine|play|move/i.test(q)) {
     return "I love playing chess! This page runs the Redox Chess engine compiled to WebAssembly. Make your move on the board and let's see how the game unfolds!";
   }
-  return "I'm Awol Ibrahim Ayalew, a Full-Stack Web & Cross-Platform Mobile Developer. You can ask me about my background, municipal and commercial projects (Civic Eye, Code Enforcement, Safeland Cafe), my engineering skills, or contact info!";
+  return "I'm Awol Ibrahim Ayalew, Software Engineer - Applied AI at AfterQuery and Full-Stack Web & Mobile Developer. Ask me about my work, projects (Code Enforcement, Soily, Enqu Made, Lib le Lib, Civic Eye), tech stack, or contact info!";
 };
 
 const Play = () => {
@@ -140,7 +153,7 @@ const Play = () => {
 
   // Chat state
   const [chatMessages, setChatMessages] = useState<ChatMessage[]>([
-    { role: 'assistant', content: 'Hello there! I am Awol Ibrahim Ayalew 👋 Full-Stack Web & Cross-Platform Mobile Developer. Ask me anything about my software engineering work, projects, municipal systems, or applied AI!' }
+    { role: 'assistant', content: 'Hi! I am Awol Ibrahim Ayalew 👋 Software Engineer - Applied AI at AfterQuery & Full-Stack Developer. Ask me about my projects, experience, or make a move on the chess board!' }
   ]);
   const [chatInput, setChatInput] = useState('');
   const [isTyping, setIsTyping] = useState(false);

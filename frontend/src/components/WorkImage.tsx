@@ -84,7 +84,7 @@ const WorkImage = (props: Props) => {
   const renderMediaContent = () => {
     if (!hasMultiple) {
       return (
-        <>
+        <div className="work-single-frame">
           <img
             src={props.image}
             alt={props.alt}
@@ -94,7 +94,7 @@ const WorkImage = (props: Props) => {
           {isVideo && (
             <video src={video} autoPlay muted playsInline loop></video>
           )}
-        </>
+        </div>
       );
     }
 

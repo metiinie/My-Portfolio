@@ -8,9 +8,9 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/xqezqygk";
 const INQUIRY_TOPICS = [
   "Full-Stack Web",
   "Mobile App",
-  "Scalable ERP",
+  "Applied AI & Agents",
+  "Data Pipelines",
   "Gov / Business System",
-  "Applied AI & CV",
   "Hiring / Role",
 ];
 

@@ -36,7 +36,18 @@ const Career = () => {
                 </div>
                 <h3>{getDisplayYear(exp.period)}</h3>
               </div>
-              <p>{exp.description}</p>
+              <div className="career-details">
+                <p>{exp.description}</p>
+                {exp.technologies && exp.technologies.length > 0 && (
+                  <div className="career-tech-pills">
+                    {exp.technologies.slice(0, 6).map((tech, tIdx) => (
+                      <span key={tIdx} className="career-tech-pill">
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </div>
             </div>
           ))}
         </div>
@@ -48,7 +59,7 @@ const Career = () => {
             <div className="education-section">
               <div className="credentials-subhead">
                 <FaGraduationCap className="credentials-subhead-icon" />
-                <h3>Education &amp; Academic Foundation</h3>
+                <h3>Education</h3>
               </div>
 
               <div className="education-card">
@@ -77,7 +88,7 @@ const Career = () => {
             <div className="certifications-section">
               <div className="credentials-subhead">
                 <FaAward className="credentials-subhead-icon" />
-                <h3>Certifications &amp; Formal Recognitions</h3>
+                <h3>Certifications</h3>
               </div>
 
               <div className="certs-grid">

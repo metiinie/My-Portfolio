@@ -20,24 +20,11 @@ const PythonAISection = () => {
             Python Engineering <span>&amp;</span> Applied AI
           </h2>
           <p className="python-ai-subtitle">
-            {pythonAndAi.subtitle}
+            {pythonAndAi.description}
           </p>
         </div>
 
         <div className="python-ai-content">
-          <div className="python-ai-story-card">
-            <h3>Bridging Practical Systems &amp; Intelligent Workflows</h3>
-            <p className="python-ai-narrative">
-              {pythonAndAi.description}
-            </p>
-            <div className="python-ai-principle">
-              <LuSparkles className="principle-icon" />
-              <blockquote>
-                &ldquo;{pythonAndAi.approach}&rdquo;
-              </blockquote>
-            </div>
-          </div>
-
           <div className="python-ai-grid">
             <div className="python-ai-card">
               <div className="card-header">
@@ -45,35 +32,35 @@ const PythonAISection = () => {
                   <FaPython />
                 </div>
                 <div>
-                  <h4>Python &amp; Backend Engineering</h4>
-                  <span>Architecture, Django &amp; Scalable APIs</span>
+                  <h4>Python &amp; Data Pipelines</h4>
+                  <span>FastAPI, Django &amp; Cloud Scale</span>
                 </div>
               </div>
               <ul className="focus-list">
                 <li>
                   <LuBinary className="list-icon" />
-                  <span>Object-oriented design &amp; modular backend architecture</span>
+                  <span>Desktop data capture &amp; Python APIs</span>
                 </li>
                 <li>
                   <LuLayers className="list-icon" />
-                  <span>Django 5, Django REST Framework, and Flask development</span>
+                  <span>FastAPI, Django, SQLAlchemy &amp; Alembic</span>
                 </li>
                 <li>
                   <LuWorkflow className="list-icon" />
-                  <span>Relational data modeling with PostgreSQL &amp; MySQL</span>
+                  <span>Redis, Elasticsearch, Kafka &amp; RabbitMQ</span>
                 </li>
                 <li>
                   <LuBinary className="list-icon" />
-                  <span>Automated workflows, Docker containerization &amp; CI/CD</span>
+                  <span>GCP/AWS serverless &amp; SQLite/PostgreSQL</span>
                 </li>
               </ul>
               <div className="card-tags">
                 <span>Python</span>
+                <span>FastAPI</span>
                 <span>Django</span>
-                <span>Flask</span>
-                <span>PostgreSQL</span>
-                <span>REST APIs</span>
-                <span>Docker</span>
+                <span>Redis</span>
+                <span>Kafka</span>
+                <span>GCP / AWS</span>
               </div>
             </div>
 
@@ -83,35 +70,34 @@ const PythonAISection = () => {
                   <BsCpuFill />
                 </div>
                 <div>
-                  <h4>Computer Vision &amp; AI-Assisted Dev</h4>
-                  <span>OpenCV Biometrics &amp; Agentic Tools</span>
+                  <h4>Applied AI &amp; Vision</h4>
+                  <span>Agents, LLM Evals &amp; OpenCV</span>
                 </div>
               </div>
               <ul className="focus-list">
                 <li>
                   <LuSparkles className="list-icon" />
-                  <span>Biometric face recognition &amp; attendance management with OpenCV</span>
+                  <span>LLM evaluations &amp; human-in-the-loop systems</span>
                 </li>
                 <li>
                   <LuWorkflow className="list-icon" />
-                  <span>Facial landmark detection, embeddings &amp; anti-fraud logging</span>
+                  <span>Explainable agronomy AI agent (Soily)</span>
                 </li>
                 <li>
                   <LuBinary className="list-icon" />
-                  <span>AI-assisted development acceleration with Claude AI, Antigravity &amp; Codex</span>
+                  <span>OpenCV facial recognition biometrics</span>
                 </li>
                 <li>
                   <LuLayers className="list-icon" />
-                  <span>Administrative dashboards for employee monitoring &amp; verification</span>
+                  <span>AI-assisted dev with Claude &amp; Codex</span>
                 </li>
               </ul>
               <div className="card-tags">
+                <span>Applied AI</span>
+                <span>LLM Evals</span>
+                <span>HITL</span>
                 <span>OpenCV</span>
-                <span>Biometrics</span>
-                <span>Antigravity</span>
                 <span>Claude AI</span>
-                <span>Codex</span>
-                <span>Computer Vision</span>
               </div>
             </div>
           </div>

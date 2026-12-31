@@ -9,6 +9,15 @@ const About = () => {
         <p className="para">
           {config.about.description}
         </p>
+        {config.about.story && config.about.story.length > 0 && (
+          <div className="about-story">
+            {config.about.story.map((paragraph, idx) => (
+              <p key={idx} className="about-story-para">
+                {paragraph}
+              </p>
+            ))}
+          </div>
+        )}
         <div className="about-roles">
           {config.developer.roles.map((role) => (
             <span key={role} className="about-role-pill">

@@ -178,7 +178,7 @@ const MyWorks = () => {
           Engineered <span>Works</span>
         </h1>
         <p className="myworks-subtitle">
-          Government platforms, cross-platform mobile apps, operational case studies, and applied AI systems by Awol Ibrahim Ayalew.
+          Selected production platforms, mobile apps, and applied AI tools.
         </p>
 
         {/* Filter Navigation */}
@@ -218,17 +218,6 @@ const MyWorks = () => {
         {filteredProjects.map((project, index) => {
           return (
             <div className="myworks-card" key={project.id}>
-              <div className="myworks-card-top-bar">
-                <span className="myworks-card-number">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                {project.statusBadge && (
-                  <span className={`myworks-badge badge-${project.type}`}>
-                    {project.statusBadge}
-                  </span>
-                )}
-              </div>
-
               <MyWorksCardImage
                 image={project.image}
                 images={(project as { images?: string[] }).images}
@@ -236,21 +225,42 @@ const MyWorks = () => {
               />
 
               <div className="myworks-card-info">
+                <div className="myworks-card-meta">
+                  <span className="myworks-card-number">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  {project.statusBadge && (
+                    <span className={`myworks-badge badge-${project.type}`}>
+                      {project.statusBadge}
+                    </span>
+                  )}
+                </div>
+
                 <h3>{project.title}</h3>
-                <p className="myworks-card-category">{project.category}</p>
                 <p className="myworks-card-description">{project.description}</p>
 
-                {project.problem && (
-                  <div className="myworks-case-snippet">
-                    <strong>The Problem:</strong> {project.problem}
-                  </div>
-                )}
-
                 <div className="myworks-card-footer">
-                  <div className="myworks-card-tech">
-                    <strong>Tech Stack:</strong> {project.technologies}
+                  <div className="myworks-tech-pills">
+                    {project.category.split("·").map((tag, tIdx) => (
+                      <span key={tIdx} className="myworks-tech-pill">
+                        {tag.trim()}
+                      </span>
+                    ))}
                   </div>
                   <div className="myworks-card-links-group">
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="myworks-card-link myworks-live-link"
+                        data-cursor="disable"
+                        title="Live Website"
+                      >
+                        <span>Live Site</span>
+                        <MdArrowOutward />
+                      </a>
+                    )}
                     {project.github && (
                       <a
                         href={project.github}
@@ -260,20 +270,7 @@ const MyWorks = () => {
                         data-cursor="disable"
                         title="GitHub Repository"
                       >
-                        <span>GitHub Repo</span>
-                        <MdArrowOutward />
-                      </a>
-                    )}
-                    {project.liveUrl && (
-                      <a
-                        href={project.liveUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="myworks-card-link myworks-live-link"
-                        data-cursor="disable"
-                        title="Live Demo / Website"
-                      >
-                        <span>Live Site</span>
+                        <span>GitHub</span>
                         <MdArrowOutward />
                       </a>
                     )}
@@ -285,7 +282,7 @@ const MyWorks = () => {
                         className="myworks-card-link"
                         data-cursor="disable"
                       >
-                        <span>Repository / Details</span>
+                        <span>Details</span>
                         <MdArrowOutward />
                       </a>
                     )}

@@ -141,6 +141,15 @@
   opacity: 1;
 }
 
+.techstack-item img.tech-icon-invert {
+  filter: grayscale(100%) invert(1) brightness(1.15);
+}
+
+.techstack-item:hover img.tech-icon-invert {
+  filter: invert(1) brightness(1.2);
+  opacity: 1;
+}
+
 .techstack-item span {
   font-size: 9px;
   color: rgba(255, 255, 255, 0.7);

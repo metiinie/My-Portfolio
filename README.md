@@ -35,25 +35,36 @@ Full-Stack Web and Cross-Platform Mobile Developer with 3 years of experience ac
 
 ## 💼 Professional Experience
 
-### 1. **Fullstack Developer (Freelance)** | Addis Ababa City Administration, Innovation & Technology Development Bureau
+### 1. **Software Engineer - Applied AI** | AfterQuery
+*Nov 2026 – Present | Remote, San Francisco, US*
+- Building and scaling complex data-capturing workflows across web (Next.js) and desktop (Python).
+- Architecting and optimizing high-throughput, low-latency data pipelines under heavy loads using GCP/AWS serverless cloud functions, Redis caching, Elasticsearch indexing, and Kafka/RabbitMQ message queues.
+- Developing AI research, LLM evaluation, and human-in-the-loop (HITL) workflows while collaborating closely with the founding team on product strategy and engineering best practices.
+
+### 2. **Full-Stack Software Engineer - Testing & Evaluation** | AfterQuery
+*Aug 2026 – Oct 2026 | Remote, San Francisco, US*
+- Engineered full-stack applications and testing and evaluation workflows using TypeScript, React, Node.js, SQL, and REST APIs.
+- Translated ambiguous requirements into relational data models, authentication flows, evaluation workflows, and business logic, applying strict input validation, role-based access control (RBAC), and structured error handling.
+
+### 3. **Fullstack Developer (Freelance)** | Addis Ababa City Administration, Innovation & Technology Development Bureau
 *Mar 2026 – Aug 2026 | Addis Ababa, Ethiopia*
 - Designed and delivered **Civic Eye**, a community-driven public infrastructure reporting platform built on an evidence-first, trust-based model enabling citizens to report and validate local problems with photo and geolocation evidence.
 - Built a secure multi-role system for citizens, moderators, and city administrators using Laravel, Vue.js, PostgreSQL, and a RESTful API backend.
 - Collaborated directly with city officials to align the platform with real government workflows; awarded an official freelance completion letter upon delivery.
 
-### 2. **Software Engineering Intern** | Qelem Meda Technologies
+### 4. **Software Engineering Intern** | Qelem Meda Technologies
 *Mar 2026 – Sep 2026 | Addis Ababa, Ethiopia*
 - Contributed production-level fullstack features across multiple client projects using React.js, Node.js, and PostgreSQL in an agile team environment.
 - Participated in sprint planning, code reviews, and technical documentation, consistently delivering maintainable code under project deadlines.
 - Completed the full structured internship programme and received a formal completion certificate and recommendation letter.
 
-### 3. **Fullstack Developer (Freelance)** | Fanos Tech P.L.C
+### 5. **Fullstack Developer (Freelance)** | Fanos Tech P.L.C
 *Jan 2024 – Jan 2025 | Addis Ababa, Ethiopia*
 - Built the **Code Enforcement Management System** for the Addis Ababa city government, a Laravel and Filament platform digitizing urban rule-violation tracking and public awareness campaigns.
 - Implemented secure, role-based data flows and full audit trails, translating complex government operational workflows into a reliable digital solution.
 - Awarded a recommendation letter following successful project handover and client acceptance.
 
-### 4. **Software Engineering Intern** | Zemenay Tech
+### 6. **Software Engineering Intern** | Zemenay Tech
 *Sep 2025 – Jan 2026 | Addis Ababa, Ethiopia*
 - Developed frontend and backend features for client-facing web applications using React.js and Node.js within an agile development team.
 - Engaged in daily standups, sprint retrospectives, and peer code reviews, building strong collaborative engineering habits.
@@ -73,48 +84,54 @@ Full-Stack Web and Cross-Platform Mobile Developer with 3 years of experience ac
 
 ## 🚀 Projects & Case Studies
 
-1. **Civic Eye — Infrastructure Reporting & Discovery Platform**
-   - *Stack*: Laravel · Vue.js · PostgreSQL · RESTful API · Geolocation
-   - Delivered for the Addis Ababa City Administration; evidence-first infrastructure issue verification.
-2. **Code Enforcement Management System (ICAMS / Denb)**
+1. **Code Enforcement Management System (ICAMS / Denb)** ([Live Site](https://denb.aacea.gov.et/) · [GitHub](https://github.com/metiinie/Code-Enforcement))
    - *Stack*: Laravel · Filament · Next.js · PWA · Dexie.js (Offline-First) · MySQL/PostgreSQL
-   - Municipal rule-violation tracking, offline field synchronization, and audit logging.
-3. **Safeland Cafe — Full-Stack QR Ordering System**
-   - *Stack*: Next.js · Node.js · WebSockets · PostgreSQL
-   - Multi-role real-time ordering for customers, waiters, kitchen display (KDS), and managers.
-4. **WOOD CARVO — Furniture Workshop Showcase & Bilingual Inquiry Website**
-   - *Stack*: Django 5 · DRF · Next.js · TypeScript · Tailwind CSS · next-intl · Render & Vercel
-   - Trilingual platform (English, Amharic, Afaan Oromo) with automated Telegram broadcasting.
-5. **Ethiopian Farmers Market Platform**
-   - *Stack*: Next.js · Node.js · PostgreSQL · Prisma · B2B Trade Facilitation
-   - Direct B2B produce transaction structuring and verified fulfillment handoff.
-6. **Edmealem Ejigu Business Group — Corporate Website**
-   - *Stack*: HTML5 · CSS3 · JavaScript · Responsive B2B Corporate Portal
-   - High-performance corporate web portal for an Ethiopian trading and investment conglomerate across industrial imports, agricultural exports, logistics, and hospitality.
-7. **Face Recognition-Based Attendance System**
-   - *Stack*: Python · OpenCV · Facial Recognition · Biometric AI · Deep Learning
-   - Automated employee attendance identification, monitoring dashboard, and anti-fraud logging.
-8. **Lib le Lib — Privacy-First HIV Support Platform**
+   - Deployed live municipal rule-violation tracking, offline field synchronization, and audit logging.
+2. **Soily — Plot-Level Agricultural Decision-Support Agent** ([GitHub](https://github.com/metiinie/Soily-Ai))
+   - *Stack*: Next.js (App Router PWA) · Tailwind CSS · Leaflet OSM · EN/AM/OM i18n · Playwright · Python AI Agent · SQLite
+   - Plot-first, decision-driven, explainable, and harvest-informed agricultural agent for smallholder farmers.
+3. **Enqu Made — Ethiopian Handmade Art & Crafts Marketplace** ([Live Demo](https://enqu-made.vercel.app/) · [GitHub](https://github.com/metiinie/Enqu_Made))
+   - *Stack*: Next.js (App Router, TypeScript) · Tailwind CSS · shadcn/ui · FastAPI (Python 3.12) · PostgreSQL · SQLAlchemy 2.0 · Alembic · Argon2id · Cloudinary/S3
+   - Mobile-first marketplace with verified artisans, order tracking, admin payouts/refunds, and an Africa/Addis_Ababa Best-selling Artisans leaderboard.
+4. **Lib le Lib — Privacy-First HIV Support Platform**
    - *Stack*: React Native · Expo · NestJS · PostgreSQL (Neon)
    - Strict medical verification gates and server-side privacy boundaries.
-9. **Multi-Vendor Food Delivery Platform**
-   - *Stack*: React.js · Redux Toolkit · Node.js · Cloud Functions · Live Tracking
-   - Real-time tri-party order lifecycle connecting customers, couriers, and kitchens.
-10. **Unique Equb Digital Management System**
-    - *Stack*: React Native · Expo · TypeScript · Jest Domain Logic
-    - Digital rotating savings group management with verifiable invariant tests.
+5. **Civic Eye — Infrastructure Reporting & Discovery Platform**
+   - *Stack*: Laravel · Vue.js · PostgreSQL · RESTful API · Geolocation
+   - Delivered for the Addis Ababa City Administration; evidence-first infrastructure issue verification.
+6. **Safeland Cafe — Full-Stack QR Ordering System**
+   - *Stack*: Next.js · Node.js · WebSockets · PostgreSQL
+   - Multi-role real-time ordering for customers, waiters, kitchen display (KDS), and managers.
+7. **Ethiopian Farmers Market Platform**
+   - *Stack*: Next.js · Node.js · PostgreSQL · Prisma · B2B Trade Facilitation
+   - Direct B2B produce transaction structuring and verified fulfillment handoff.
+8. **Face Recognition-Based Attendance System**
+   - *Stack*: Python · OpenCV · Facial Recognition · Biometric AI · Deep Learning
+   - Automated employee attendance identification, monitoring dashboard, and anti-fraud logging.
+9. **Unique Equb Digital Management System**
+   - *Stack*: React Native · Expo · TypeScript · Jest Domain Logic
+   - Digital rotating savings group management with verifiable invariant tests.
+10. **WOOD CARVO — Furniture Workshop Showcase & Bilingual Inquiry Website**
+    - *Stack*: Django 5 · DRF · Next.js · TypeScript · Tailwind CSS · next-intl · Render & Vercel
+    - Trilingual platform (English, Amharic, Afaan Oromo) with automated Telegram broadcasting.
+11. **Edmealem Ejigu Business Group — Corporate Website**
+    - *Stack*: HTML5 · CSS3 · JavaScript · Responsive B2B Corporate Portal
+    - High-performance corporate web portal for an Ethiopian trading and investment conglomerate across industrial imports, agricultural exports, logistics, and hospitality.
+12. **Multi-Vendor Food Delivery Platform**
+    - *Stack*: React.js · Redux Toolkit · Node.js · Cloud Functions · Live Tracking
+    - Real-time tri-party order lifecycle connecting customers, couriers, and kitchens.
 
 ---
 
 ## 🛠️ Technical Skills
 
 - **Languages**: JavaScript, TypeScript, PHP, Python, HTML5, CSS3, SQL
-- **Frontend**: React.js, Next.js, Vue.js, React Native, Bootstrap, Redux Toolkit, Tailwind CSS
-- **Backend**: Node.js, NestJS, Laravel, Django, Flask, REST APIs
-- **Databases**: PostgreSQL (standard & Neon serverless), MySQL, MongoDB, Firestore, Redis
-- **DevOps & Cloud**: Docker, CI/CD pipelines, Firebase, IIS, Vercel, Render
-- **Tools**: Git, Postman, Visual Studio Code, Filament, OpenCV
-- **AI-Assisted Development**: Claude AI, Antigravity, Codex
+- **Frontend**: React.js, Next.js, Vue.js, React Native, Tailwind CSS, shadcn/ui, Bootstrap, Redux Toolkit
+- **Backend**: Node.js, NestJS, Laravel, FastAPI, Django, Flask, SQLAlchemy, Alembic, REST APIs
+- **Databases & Messaging**: PostgreSQL (standard & Neon serverless), MySQL, SQLite, MongoDB, Firestore, Redis, Elasticsearch, Kafka, RabbitMQ
+- **DevOps & Cloud**: Docker, GCP, AWS, Serverless Cloud Functions, CI/CD pipelines, Firebase, IIS, Vercel, Render
+- **Tools**: Git, Postman, Visual Studio Code, Filament, OpenCV, Playwright
+- **Applied AI & AI-Assisted Development**: LLM Evaluations, Human-in-the-Loop (HITL) Systems, Claude AI, Antigravity, Codex
 - **Human Languages**: English (Professional working proficiency), Amharic (Native)
 - **Core Strengths**: Problem solving, Clear communication, Team collaboration, Time management, Adaptability, Attention to detail, Continuous learning
 
