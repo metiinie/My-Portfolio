@@ -5,6 +5,7 @@ import { config } from "../config";
 interface WhatIDoItem {
   num: string;
   title: string;
+  badge?: string;
   description: string;
   details: string;
   tools: string[];
@@ -37,7 +38,12 @@ const WhatIDo = () => {
                 <div className="what-content-header">
                   <span className="what-num">{item.num}</span>
                   <div className="what-title-wrap">
-                    <h3>{item.title}</h3>
+                    <div className="what-title-row">
+                      <h3>{item.title}</h3>
+                      {item.badge && (
+                        <span className="what-focus-badge">{item.badge}</span>
+                      )}
+                    </div>
                     <h4>{item.description}</h4>
                   </div>
                   <div className="what-arrow"></div>

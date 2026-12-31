@@ -46,6 +46,7 @@ const Navbar = () => {
 
       lenis.on("scroll", (e: { scroll: number }) => {
         updateScrollState(e.scroll);
+        ScrollTrigger.update();
       });
 
       // Start paused on desktop where 3D loader runs; start immediately on tablet

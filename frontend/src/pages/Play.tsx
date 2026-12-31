@@ -73,7 +73,8 @@ Technical Skills:
 - Databases & Messaging: PostgreSQL (standard and Neon serverless), MySQL, SQLite, MongoDB, Firestore, Redis, Elasticsearch, Kafka, RabbitMQ
 - DevOps & Cloud: Docker, GCP, AWS, Serverless Cloud Functions, CI/CD pipelines, Firebase, IIS, Vercel, Render
 - Tools: Git, Postman, Visual Studio Code, Filament, OpenCV, Playwright
-- AI-Assisted & Applied AI: LLM Evaluations, Human-in-the-Loop (HITL) Systems, Claude AI, Antigravity, Codex
+- AI-Assisted & Applied AI: LLM Evaluations, Human-in-the-Loop (HITL) Systems, Soily AI, OpenCV Face Recognition, Claude AI, Antigravity, Codex
+- Specialized Focus (What I Do): Cybersecurity (completing security bootcamps and hands-on AppSec/OWASP/API hardening labs alongside production RBAC and Argon2id experience)
 
 Projects:
 - Code Enforcement Management System (ICAMS / Denb): deployed live government platform digitizing urban code enforcement for Addis Ababa (Laravel, Filament, Next.js, PWA, Dexie.js offline-first) — Live: https://denb.aacea.gov.et/ | GitHub: https://github.com/metiinie/Code-Enforcement
@@ -124,6 +125,9 @@ const getClientPersonaFallback = (query: string): string => {
   }
   if (/project|portfolio|work|civic|code|safe|wood|farm/i.test(q)) {
     return "Some of my featured projects include **Code Enforcement Management System (ICAMS / Denb)** (deployed live at https://denb.aacea.gov.et/), **Soily** (plot-level Python AI agronomy agent), **Enqu Made** (Ethiopian handmade crafts marketplace in FastAPI & Next.js), **Lib le Lib** (privacy-first healthcare support app), **Civic Eye** (Addis Ababa infrastructure platform), and **Safeland Cafe**. Click 'See All Works' on the portfolio to explore them all!";
+  }
+  if (/cyber|security|bootcamp|owasp/i.test(q)) {
+    return "Under **What I Do**, my specialized focus is **Cybersecurity** — I'm actively completing cybersecurity bootcamps and hands-on AppSec labs alongside my production RBAC, Argon2id, and privacy-isolation engineering work.";
   }
   if (/skill|stack|technolog|react|vue|laravel|django|fastapi|python|node/i.test(q)) {
     return "My primary tech stack covers React, Next.js, Vue.js, React Native, TypeScript, Python (FastAPI, Django), Node.js, NestJS, Laravel, PostgreSQL, Redis, Elasticsearch, Kafka, RabbitMQ, GCP/AWS, and Docker. I specialize in Applied AI workflows, high-throughput pipelines, and secure role-based systems.";

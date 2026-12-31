@@ -49,7 +49,7 @@ export const config = {
         description: "I'm Awol Ibrahim Ayalew — a Software Engineer specializing in Applied AI and Full-Stack Web & Mobile systems, turning complex real-world problems into reliable production software.",
         story: [
             "Working remotely as a Software Engineer – Applied AI at AfterQuery (San Francisco), I build and scale Next.js web and Python desktop data-capturing workflows, LLM evaluation pipelines, and human-in-the-loop systems powered by GCP/AWS serverless functions, Redis, Elasticsearch, Kafka, and RabbitMQ. Previously there as a Full-Stack Software Engineer – Testing & Evaluation, I engineered TypeScript, React, Node.js, and SQL applications with strict RBAC and validation — building on earlier engineering internships at Qelem Meda Technologies and Zemenay Tech alongside my B.Sc. Software Engineering studies at Dire Dawa University.",
-            "Across public institutions and startups, I ship software designed for real-world constraints: Addis Ababa's live Code Enforcement Management System (denb.aacea.gov.et) with offline-first sync, the Civic Eye infrastructure reporting platform, Soily (an explainable plot-level agricultural AI agent in English, Amharic, and Afaan Oromo), Enqu Made (a FastAPI and Next.js marketplace for verified Ethiopian artisans), privacy-first healthcare software (Lib le Lib), and real-time QR ordering (Safeland Cafe)."
+            "Across public institutions and startups, I ship Python, web, and mobile software built for real-world constraints: Addis Ababa's live Code Enforcement Management System (denb.aacea.gov.et) with offline-first sync, the Civic Eye infrastructure reporting platform, Soily (an explainable plot-level agricultural AI agent in English, Amharic, and Afaan Oromo), Enqu Made (a FastAPI and Next.js marketplace for verified Ethiopian artisans), OpenCV facial recognition attendance, privacy-first healthcare software (Lib le Lib), and real-time QR ordering (Safeland Cafe)."
         ],
         approach: "Model the domain clearly, keep interfaces simple, test critical paths, and ship reliably.",
         whatIBuild: [
@@ -135,18 +135,6 @@ export const config = {
             tools: ["Python", "OpenCV", "Face Recognition", "Claude AI", "Antigravity", "Codex", "FastAPI"]
         }
     ],
-    pythonAndAi: {
-        title: "Python Engineering & Applied AI",
-        subtitle: "Applied AI agents, high-throughput data pipelines, and Python backends.",
-        description: "Scaling data-capturing workflows, LLM evaluation pipelines, and FastAPI/Python AI agents in production.",
-        focusAreas: [
-            "LLM evaluation & human-in-the-loop workflows",
-            "High-throughput pipelines (Redis, Elasticsearch, Kafka, GCP/AWS)",
-            "FastAPI, Django & SQLAlchemy backend services",
-            "Computer vision biometrics with OpenCV"
-        ],
-        approach: "Start with a real problem, choose the right tool, verify it, and ship clean code."
-    },
     experiences: [
         {
             position: "Software Engineer - Applied AI",
@@ -493,7 +481,7 @@ export const config = {
         {
             id: "full-stack",
             num: "01",
-            title: "FULL-STACK WEB DEVELOPER",
+            title: "FULL-STACK WEB",
             description: "Production web apps & RESTful APIs",
             details: "Fast, role-based web applications in React, Next.js, Vue, Node.js, and Laravel backed by clean relational schemas.",
             tools: ["React.js", "Next.js", "Vue.js", "Node.js", "Laravel", "PostgreSQL", "TypeScript"]
@@ -501,34 +489,35 @@ export const config = {
         {
             id: "mobile",
             num: "02",
-            title: "CROSS-PLATFORM MOBILE DEVELOPER",
+            title: "MOBILE APPS",
             description: "iOS & Android apps with React Native & Expo",
-            details: "Offline-capable mobile apps with Redux Toolkit, push notifications, and domain-tested state logic.",
+            details: "Offline-capable mobile apps (Civic Eye, Lib le Lib, Unique Equb) with Redux Toolkit, push notifications, and domain-tested logic.",
             tools: ["React Native", "Expo", "Redux Toolkit", "TypeScript", "Jest", "Offline Caching"]
         },
         {
             id: "erp-systems",
             num: "03",
-            title: "SCALABLE DATA & ERP SYSTEMS",
-            description: "High-throughput pipelines & enterprise workflows",
-            details: "Modular platforms and low-latency pipelines powered by Redis caching, Elasticsearch indexing, and Kafka/RabbitMQ queues.",
-            tools: ["Laravel", "FastAPI", "PostgreSQL", "Redis", "Elasticsearch", "Kafka", "RabbitMQ", "Docker"]
-        },
-        {
-            id: "business-systems",
-            num: "04",
-            title: "GOVERNMENT & BUSINESS SYSTEMS",
-            description: "Municipal portals & offline-first field ops",
-            details: "Deployed municipal systems like Civic Eye and Addis Ababa's Code Enforcement platform with full audit trails.",
-            tools: ["Filament", "PWA", "Dexie.js", "RBAC", "Audit Logging"]
+            title: "ERP & DATA SYSTEMS",
+            description: "Business, enterprise & government ERP platforms",
+            details: "Engineered commercial, enterprise, and government ERP systems — including municipal Code Enforcement (denb.aacea.gov.et) — alongside high-throughput pipelines with Redis, Elasticsearch, and Kafka/RabbitMQ.",
+            tools: ["Laravel", "Filament", "FastAPI", "PostgreSQL", "Dexie.js", "Redis", "Kafka", "Audit Trails"]
         },
         {
             id: "ai-solutions",
-            num: "05",
-            title: "APPLIED AI & INTELLIGENT SYSTEMS",
+            num: "04",
+            title: "APPLIED AI",
             description: "AI agents, LLM evaluations & computer vision",
-            details: "Explainable AI decision-support agents, LLM evaluation & HITL workflows, and OpenCV biometrics on GCP/AWS.",
+            details: "Explainable AI decision-support agents (Soily), LLM evaluation & HITL workflows, and OpenCV biometrics on GCP/AWS.",
             tools: ["Python", "FastAPI", "GCP / AWS", "LLM Evals", "HITL", "OpenCV", "Claude AI"]
+        },
+        {
+            id: "cybersecurity",
+            num: "05",
+            title: "CYBERSECURITY",
+            badge: "Specialized Focus",
+            description: "AppSec bootcamps, OWASP & secure engineering",
+            details: "Currently advancing through Cybersecurity bootcamps and AppSec labs — pairing vulnerability testing with production RBAC, Argon2id sessions, and data isolation.",
+            tools: ["Security Bootcamps", "AppSec & OWASP", "Auth & RBAC", "Argon2id", "API Hardening"]
         }
     ],
     skills: {

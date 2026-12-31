@@ -24,7 +24,9 @@ const SYSTEM_FACTS = {
     frontend: "React.js, Next.js, Vue.js, React Native, Tailwind CSS, shadcn/ui, Bootstrap, Redux Toolkit",
     backend: "Node.js, NestJS, Laravel, FastAPI, Django, Flask, SQLAlchemy, Alembic, RESTful APIs",
     databases: "PostgreSQL (including Neon serverless), MySQL, SQLite, MongoDB, Firestore, Redis, Elasticsearch",
-    cloud: "Docker, GCP, AWS, Serverless Cloud Functions, Kafka, RabbitMQ, CI/CD pipelines, Vercel, Render, Firebase, IIS"
+    cloud: "Docker, GCP, AWS, Serverless Cloud Functions, Kafka, RabbitMQ, CI/CD pipelines, Vercel, Render, Firebase, IIS",
+    tools: "Git, Postman, VS Code, Filament, OpenCV, Playwright",
+    cybersecurity: "Cybersecurity (What I Do specialized focus — completing security bootcamps & AppSec labs)"
   },
   projects: [
     {
@@ -170,9 +172,13 @@ function generatePersonaResponse(userMessage) {
     return `Here are some of my standout engineering projects:\n\n1. **Code Enforcement Management System (ICAMS / Denb)** — Deployed live municipal violation tracking platform with offline-first PWA (https://denb.aacea.gov.et/)\n2. **Soily** — Plot-level agricultural decision-support AI agent (Next.js PWA, Leaflet OSM, Python AI Agent, SQLite)\n3. **Enqu Made** — Mobile-first Ethiopian handmade crafts marketplace (Next.js, shadcn/ui, FastAPI Python 3.12, PostgreSQL)\n4. **Lib le Lib** — Privacy-first HIV support & verification mobile platform (React Native, Expo, NestJS, PostgreSQL)\n5. **Civic Eye** — Public infrastructure reporting platform for Addis Ababa City Administration (Laravel, Vue.js, PostgreSQL)\n6. **Safeland Cafe** — Real-time QR ordering and live kitchen KDS in Hawassa (Next.js, Node.js, WebSockets)\n\nYou can also click **See All Works** on this portfolio for in-depth case studies!`;
   }
 
+  if (/cyber|security|bootcamp|owasp/i.test(query)) {
+    return `My specialized focus in **What I Do** is **Cybersecurity** — I'm actively completing cybersecurity bootcamps and hands-on AppSec labs (OWASP, auth & API hardening) alongside my production work implementing RBAC, Argon2id sessions, audit trails, and strict privacy isolation.`;
+  }
+
   // Skills / Tech stack
   if (/skill|tech\s*stack|stack|technolog|language|framework|python|django|fastapi|react|vue|laravel|node/i.test(query)) {
-    return `My core technical stack includes:\n\n• **Languages:** ${SYSTEM_FACTS.skills.languages}\n• **Frontend:** ${SYSTEM_FACTS.skills.frontend}\n• **Backend:** ${SYSTEM_FACTS.skills.backend}\n• **Databases & Caching/Search:** ${SYSTEM_FACTS.skills.databases}\n• **Cloud, Messaging & DevOps:** ${SYSTEM_FACTS.skills.cloud}\n\nI focus on Applied AI pipelines, scalable system architecture, clean role-based data integrity, and high-performance user experiences.`;
+    return `My core technical stack includes:\n\n• **Languages:** ${SYSTEM_FACTS.skills.languages}\n• **Frontend:** ${SYSTEM_FACTS.skills.frontend}\n• **Backend:** ${SYSTEM_FACTS.skills.backend}\n• **Databases & Caching/Search:** ${SYSTEM_FACTS.skills.databases}\n• **Cloud, Messaging & DevOps:** ${SYSTEM_FACTS.skills.cloud}\n• **What I Do (Specialized Focus):** ${SYSTEM_FACTS.skills.cybersecurity}\n\nPython and Applied AI are core production skills (Soily AI, Face Recognition, Enqu Made, AfterQuery).`;
   }
 
   // Experience / Jobs / Internships

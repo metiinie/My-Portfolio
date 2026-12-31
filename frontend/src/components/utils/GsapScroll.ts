@@ -177,10 +177,10 @@ export function setAllTimeline() {
 
   const careerTimeline = gsap.timeline({
     scrollTrigger: {
-      trigger: ".career-section",
-      start: "top 50%",
-      end: "bottom 30%",
-      scrub: 1.5,
+      trigger: ".career-info",
+      start: "top 65%",
+      end: "bottom 55%",
+      scrub: 1,
       invalidateOnRefresh: true,
     },
   });
@@ -200,12 +200,6 @@ export function setAllTimeline() {
       0
     )
     .fromTo(
-      ".career-info-box",
-      { opacity: 0 },
-      { opacity: 1, stagger: 0.1, duration: 0.5 },
-      0
-    )
-    .fromTo(
       ".career-dot",
       { animationIterationCount: "infinite" },
       {
@@ -216,19 +210,6 @@ export function setAllTimeline() {
       0
     );
 
-  if (window.innerWidth > 1024) {
-    careerTimeline.fromTo(
-      ".career-section",
-      { y: 0 },
-      { y: "20%", duration: 0.5, delay: 0.2 },
-      0
-    );
-  } else {
-    careerTimeline.fromTo(
-      ".career-section",
-      { y: 0 },
-      { y: 0, duration: 0.5, delay: 0.2 },
-      0
-    );
-  }
+  // Keep every career entry fully visible with zero opacity dimming
+  gsap.set(".career-info-box", { opacity: 1, clearProps: "transform" });
 }

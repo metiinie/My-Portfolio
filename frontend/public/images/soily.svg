@@ -23,8 +23,8 @@
   <circle cx="120" cy="80" r="8" fill="#10b981"/>
   <circle cx="145" cy="80" r="8" fill="#84cc16"/>
   <circle cx="170" cy="80" r="8" fill="#fbbf24"/>
-  <text x="210" y="87" fill="#ecfdf5" font-family="system-ui, sans-serif" font-size="21" font-weight="700">Soily — Plot-Level Agricultural Agent</text>
-  <text x="565" y="87" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="14">Next.js PWA · Leaflet OSM · Python AI Agent · SQLite</text>
+  <text x="200" y="86" fill="#ecfdf5" font-family="system-ui, sans-serif" font-size="19" font-weight="700">Soily — Agricultural AI Agent</text>
+  <text x="515" y="86" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="14">Next.js PWA · Leaflet OSM · Python AI · SQLite</text>
 
   <rect x="995" y="63" width="175" height="34" rx="8" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="1"/>
   <circle cx="1015" cy="80" r="5" fill="#10b981"/>

@@ -30,7 +30,7 @@ const Career = () => {
                 <div className="career-role">
                   <h4>{exp.position}</h4>
                   <h5>{exp.company}</h5>
-                  <span style={{ fontSize: "12px", color: "rgba(255, 255, 255, 0.55)", display: "block", marginTop: "2px" }}>
+                  <span style={{ fontSize: "12px", color: "rgba(255, 255, 255, 0.74)", display: "block", marginTop: "3px" }}>
                     {exp.period} &bull; {exp.location}
                   </span>
                 </div>

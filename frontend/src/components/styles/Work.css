@@ -599,7 +599,7 @@
 
 .work-carousel-badge {
   position: absolute;
-  top: 10px;
+  bottom: 10px;
   left: 10px;
   padding: 3px 9px;
   border-radius: 12px;

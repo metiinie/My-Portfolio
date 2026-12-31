@@ -131,7 +131,8 @@ Full-Stack Web and Cross-Platform Mobile Developer with 3 years of experience ac
 - **Databases & Messaging**: PostgreSQL (standard & Neon serverless), MySQL, SQLite, MongoDB, Firestore, Redis, Elasticsearch, Kafka, RabbitMQ
 - **DevOps & Cloud**: Docker, GCP, AWS, Serverless Cloud Functions, CI/CD pipelines, Firebase, IIS, Vercel, Render
 - **Tools**: Git, Postman, Visual Studio Code, Filament, OpenCV, Playwright
-- **Applied AI & AI-Assisted Development**: LLM Evaluations, Human-in-the-Loop (HITL) Systems, Claude AI, Antigravity, Codex
+- **Applied AI & AI-Assisted Development**: Soily AI, OpenCV Face Recognition, LLM Evaluations, Human-in-the-Loop (HITL) Systems, Claude AI, Antigravity, Codex
+- **Cybersecurity (Specialized Focus)**: Bootcamps & hands-on AppSec, OWASP, and auth/RBAC hardening labs
 - **Human Languages**: English (Professional working proficiency), Amharic (Native)
 - **Core Strengths**: Problem solving, Clear communication, Team collaboration, Time management, Adaptability, Attention to detail, Continuous learning
 
