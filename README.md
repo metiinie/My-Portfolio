@@ -150,10 +150,10 @@ Full-Stack Web and Cross-Platform Mobile Developer with 2+ years of experience a
 ## 📂 Project Structure
 
 ```text
-├── api/               # Vercel serverless entrypoint re-exporting backend chat handler
-├── backend/           # Node.js HTTP server & multi-provider AI chat persona service
-├── frontend/          # React 18 + TypeScript + Vite + Three.js client application
-├── vercel.json        # Vercel build & SPA/API routing configuration
+├── api/               # Root Vercel serverless entrypoint
+├── backend/           # Standalone Node.js HTTP server & Render backend
+├── frontend/          # Vercel Root Directory: Vite + React + frontend/api/chat.js + vercel.json
+├── vercel.json        # Repository-root Vercel fallback config
 ├── render.yaml        # Render backend service configuration
 └── README.md          # Project documentation
 ```
