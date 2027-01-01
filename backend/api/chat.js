@@ -6,34 +6,34 @@ const SYSTEM_FACTS = {
   location: "Addis Ababa, Ethiopia",
   email: "abumahilkerim@gmail.com",
   phone: "+251 918 982 161",
-  experienceYears: 3,
+  experienceYears: 2,
   education:
     "Dire Dawa University (Jan 2021 - Jan 2026), B.Sc. in Software Engineering (graduated Jan 2026)",
-  portfolio: "https://awol-ibrahim.vercel.app",
+  portfolio: "https://awol-ibrahim-dev.vercel.app",
   linkedin: "https://www.linkedin.com/in/awolbuilds",
   github: "https://github.com/metiinie",
   roles: [
     "AfterQuery (Software Engineer - Applied AI, Nov 2026 - Present, Remote · San Francisco, US)",
     "AfterQuery (Full-Stack Software Engineer - Testing & Evaluation, Aug 2026 - Oct 2026, Remote · San Francisco, US)",
     "Qelem Meda Technologies (Software Engineering Intern, Mar 2026 - Sep 2026, Onsite · Addis Ababa, Ethiopia)",
-    "Addis Ababa City Administration (Civic Eye platform, Mar 2026 - Aug 2026, Onsite & Remote · Addis Ababa, Ethiopia)",
+    "Addis Ababa City Administration (Code Enforcement Management System, Mar 2026 - Aug 2026, Onsite & Remote · Addis Ababa, Ethiopia)",
     "Zemenay Tech (Software Engineering Intern, Sep 2025 - Jan 2026, Remote while B.Sc. student · Addis Ababa, Ethiopia)",
-    "Fanos Tech P.L.C (Municipal Code Enforcement System, Jan 2024 - Jan 2025, Remote while B.Sc. student · Addis Ababa, Ethiopia)"
+    "Fanos Tech P.L.C (Civic Eye & Safeland Cafe, Jan 2024 - Jan 2025, Remote while B.Sc. student · Addis Ababa, Ethiopia)"
   ],
   skills: {
     languages: "JavaScript, TypeScript, PHP, Python, HTML5, CSS3, SQL",
-    frontend: "React.js, Next.js, Vue.js, React Native, Tailwind CSS, shadcn/ui, Bootstrap, Redux Toolkit",
-    backend: "Node.js, NestJS, Laravel, FastAPI, Django, Flask, SQLAlchemy, Alembic, RESTful APIs",
+    frontend: "React.js, Next.js, Vue.js, React Native, Expo, Tailwind CSS, shadcn/ui, Bootstrap, Redux Toolkit",
+    backend: "Node.js, NestJS, Socket.IO, Laravel, FastAPI, Django, Flask, SQLAlchemy, Alembic, RESTful APIs",
     databases: "PostgreSQL (including Neon serverless), MySQL, SQLite, MongoDB, Firestore, Redis, Elasticsearch",
     cloud: "Docker, GCP, AWS, Serverless Cloud Functions, Kafka, RabbitMQ, CI/CD pipelines, Vercel, Render, Firebase",
-    tools: "Git, Postman, VS Code, Filament, OpenCV, Playwright",
+    tools: "Git, Postman, VS Code, Filament, OpenCV, Playwright, Vitest, Jest",
     cybersecurity: "Cybersecurity (What I Do specialized focus — completing security bootcamps & AppSec labs)"
   },
   projects: [
     {
       name: "Code Enforcement Management System (ICAMS / Denb)",
       tags: "Laravel, Filament, Next.js, PWA, Dexie.js (Offline-First)",
-      desc: "Deployed live municipal government platform (https://denb.aacea.gov.et/) digitizing urban rule-violation tracking and public awareness campaigns with full audit trails and offline-first mobile synchronization."
+      desc: "Deployed live municipal government platform (https://denb.aacea.gov.et/) built for the Addis Ababa City Administration, digitizing urban rule-violation tracking and public awareness campaigns with full audit trails and offline-first mobile synchronization."
     },
     {
       name: "Soily",
@@ -53,12 +53,12 @@ const SYSTEM_FACTS = {
     {
       name: "Civic Eye",
       tags: "Laravel, Vue.js, PostgreSQL, Geolocation",
-      desc: "Community-driven public infrastructure reporting platform built for the Addis Ababa City Administration Innovation & Technology Development Bureau. Citizens submit issues with photo & GPS evidence; city administrators manage and verify repairs."
+      desc: "Community-driven public infrastructure reporting platform built at Fanos Tech P.L.C where citizens submit issues with photo & GPS evidence and moderators/administrators manage review and escalation workflows."
     },
     {
       name: "Safeland Cafe",
-      tags: "Next.js, Node.js, WebSockets, PostgreSQL",
-      desc: "Role-based QR code restaurant ordering platform in Hawassa, Ethiopia featuring real-time synchronized kitchen display (KDS), waiter, and manager dashboards."
+      tags: "Next.js, NestJS, Socket.IO, PostgreSQL",
+      desc: "Role-based QR code restaurant ordering platform built at Fanos Tech P.L.C featuring real-time synchronized customer, waiter, kitchen display (KDS), and manager dashboards."
     },
     {
       name: "Ethiopian Farmers Market Platform",
@@ -97,7 +97,7 @@ const SERVER_SYSTEM_PROMPT = `You are the portfolio chat persona for Awol Ibrahi
 
 Profile:
 - Name: Awol Ibrahim Ayalew (Awol Ibrahim); based in Addis Ababa, Ethiopia.
-- Role: Applied AI & Full-Stack Software Engineer with 3+ years of experience.
+- Role: Applied AI & Full-Stack Software Engineer with 2+ years of experience.
 - Education: Dire Dawa University (Jan 2021 - Jan 2026) — graduated with a B.Sc. in Software Engineering.
 - Work Mode: While studying for my B.Sc. (2024 - Jan 2026), my engineering engagements (Fanos Tech, Zemenay Tech) were remote. Since graduating in Jan 2026, I have worked both onsite and remotely (onsite at Qelem Meda Technologies, onsite & remote with Addis Ababa City Administration, and remotely at AfterQuery).
 
@@ -105,9 +105,9 @@ Professional Experience (reverse-chronological):
 1. Software Engineer - Applied AI | AfterQuery (Nov 2026 - Present, Remote · San Francisco, US): Next.js web and Python desktop data-capturing workflows, high-throughput pipelines with GCP/AWS, Redis, Elasticsearch, Kafka, RabbitMQ, LLM evaluations, and human-in-the-loop workflows.
 2. Full-Stack Software Engineer - Testing & Evaluation | AfterQuery (Aug 2026 - Oct 2026, Remote · San Francisco, US): Full-stack evaluation apps using TypeScript, React, Node.js, SQL, REST APIs, RBAC, and validation.
 3. Software Engineering Intern | Qelem Meda Technologies (Mar 2026 - Sep 2026, Onsite · Addis Ababa, Ethiopia): Onsite production React.js, Node.js, PostgreSQL features. Completion certificate and recommendation.
-4. Fullstack Developer (Freelance) | Addis Ababa City Administration, IT Bureau (Mar 2026 - Aug 2026, Onsite & Remote · Addis Ababa, Ethiopia): Delivered Civic Eye (Laravel, Vue.js, PostgreSQL, Geolocation). Official completion letter.
-5. Software Engineering Intern | Zemenay Tech (Sep 2025 - Jan 2026, Remote while B.Sc. student · Addis Ababa, Ethiopia): Client web features with React.js and Node.js. Completion certificate and recommendation.
-6. Fullstack Developer (Freelance) | Fanos Tech P.L.C (Jan 2024 - Jan 2025, Remote while B.Sc. student · Addis Ababa, Ethiopia): Built municipal Code Enforcement Management System (Laravel, Filament). Recommendation letter.
+4. Freelance Full-Stack Developer | Addis Ababa City Administration, IT Bureau (Mar 2026 - Aug 2026, Onsite & Remote · Addis Ababa, Ethiopia): Built the live Code Enforcement Management System (Laravel, Filament, Next.js, Dexie.js offline-first PWA). Official completion letter.
+5. Software Engineering Intern | Zemenay Tech (Sep 2025 - Jan 2026, Remote while B.Sc. student · Addis Ababa, Ethiopia): Built React.js and Node.js interfaces and REST endpoints. Completion certificate and recommendation.
+6. Freelance Full-Stack Developer | Fanos Tech P.L.C (Jan 2024 - Jan 2025, Remote while B.Sc. student · Addis Ababa, Ethiopia): Built Civic Eye (Laravel, Vue.js, PostgreSQL) and Safeland Cafe (Next.js, NestJS, Socket.IO). Recommendation letter.
 
 Technical Skills:
 - Languages: ${SYSTEM_FACTS.skills.languages}
@@ -184,17 +184,17 @@ function generatePersonaResponse(userMessage) {
 
   if (/civic\s*eye/i.test(query)) {
     const p = findProject("Civic Eye");
-    return `**Civic Eye** is one of my key government projects:\n\n• **Client:** Addis Ababa City Administration (Innovation & Technology Development Bureau)\n• **Tech Stack:** ${p.tags}\n• **What it does:** ${p.desc}\n• **Outcome:** Collaborated onsite and remotely with city officials; delivered with official completion certification.`;
+    return `**Civic Eye** is one of my key projects built at Fanos Tech P.L.C:\n\n• **Role:** Freelance Full-Stack Developer at Fanos Tech P.L.C (Remote while B.Sc. student)\n• **Tech Stack:** ${p.tags}\n• **What it does:** ${p.desc}\n• **Outcome:** Earned a formal recommendation letter upon delivery.`;
   }
 
   if (/code\s*enforcement|denb|icams/i.test(query)) {
     const p = findProject("Code Enforcement");
-    return `**Code Enforcement Management System (ICAMS / Denb):**\n\n• **Client:** Addis Ababa City Government (via Fanos Tech, built remotely while a student)\n• **Tech Stack:** ${p.tags}\n• **What it does:** ${p.desc}\n• **Live Link:** https://denb.aacea.gov.et/\n• **GitHub:** https://github.com/metiinie/Code-Enforcement`;
+    return `**Code Enforcement Management System (ICAMS / Denb):**\n\n• **Client:** Addis Ababa City Administration, Innovation & Technology Development Bureau (Mar 2026 – Aug 2026, Onsite & Remote)\n• **Tech Stack:** ${p.tags}\n• **What it does:** ${p.desc}\n• **Live Link:** https://denb.aacea.gov.et/\n• **GitHub:** https://github.com/metiinie/Code-Enforcement`;
   }
 
   if (/safe\s*land|cafe|qr\s*order/i.test(query)) {
     const p = findProject("Safeland Cafe");
-    return `**Safeland Cafe Ordering System:**\n\n• **Location:** Hawassa, Ethiopia\n• **Tech Stack:** ${p.tags}\n• **Architecture:** Zero-download QR code table ordering synchronized with live kitchen display systems (KDS) via WebSockets.`;
+    return `**Safeland Cafe Ordering System:**\n\n• **Company:** Fanos Tech P.L.C (Remote while B.Sc. student)\n• **Tech Stack:** ${p.tags}\n• **Architecture:** Zero-download QR code table ordering synchronized across customer, waiter, kitchen display (KDS), and manager views via Socket.IO.\n• **Live Link:** https://safe-land-cafe.vercel.app/`;
   }
 
   if (/wood\s*carvo|furniture/i.test(query)) {
@@ -232,7 +232,7 @@ function generatePersonaResponse(userMessage) {
   }
 
   if (/experience|career|job|intern|company|companies|work\s*history|work\s*mode|afterquery|onsite|remote/i.test(query)) {
-    return `My professional software engineering background (reverse-chronological):\n\n• **AfterQuery (Remote · San Francisco, US)** — Software Engineer - Applied AI (Nov 2026 – Present): Scaling Next.js/Python workflows, high-throughput pipelines (GCP/AWS, Redis, Elasticsearch, Kafka, RabbitMQ), and LLM evals.\n• **AfterQuery (Remote · San Francisco, US)** — Full-Stack Software Engineer - Testing & Evaluation (Aug 2026 – Oct 2026).\n• **Qelem Meda Technologies (Onsite · Addis Ababa)** — Software Engineering Intern (Mar 2026 – Sep 2026).\n• **Addis Ababa City Administration, IT Bureau (Onsite & Remote · Addis Ababa)** — Fullstack Developer, Civic Eye (Mar 2026 – Aug 2026).\n• **Zemenay Tech (Remote while B.Sc. student)** — Software Engineering Intern (Sep 2025 – Jan 2026).\n• **Fanos Tech P.L.C (Remote while B.Sc. student)** — Fullstack Developer, Code Enforcement System (Jan 2024 – Jan 2025).`;
+    return `My professional software engineering background (reverse-chronological):\n\n• **AfterQuery (Remote · San Francisco, US)** — Software Engineer - Applied AI (Nov 2026 – Present): Scaling Next.js/Python workflows, high-throughput pipelines (GCP/AWS, Redis, Elasticsearch, Kafka, RabbitMQ), and LLM evals.\n• **AfterQuery (Remote · San Francisco, US)** — Full-Stack Software Engineer - Testing & Evaluation (Aug 2026 – Oct 2026).\n• **Qelem Meda Technologies (Onsite · Addis Ababa)** — Software Engineering Intern (Mar 2026 – Sep 2026).\n• **Addis Ababa City Administration, IT Bureau (Onsite & Remote · Addis Ababa)** — Freelance Full-Stack Developer, Code Enforcement System (Mar 2026 – Aug 2026).\n• **Zemenay Tech (Remote while B.Sc. student)** — Software Engineering Intern (Sep 2025 – Jan 2026).\n• **Fanos Tech P.L.C (Remote while B.Sc. student)** — Freelance Full-Stack Developer, Civic Eye & Safeland Cafe (Jan 2024 – Jan 2025).`;
   }
 
   if (/cyber|security|bootcamp|owasp/i.test(query)) {
@@ -244,7 +244,7 @@ function generatePersonaResponse(userMessage) {
   }
 
   if (/project|portfolio|works|what have you built|case stud/i.test(query)) {
-    return `Here are some of my standout engineering projects:\n\n1. **Code Enforcement Management System (ICAMS / Denb)** — Deployed live municipal platform with offline-first PWA (https://denb.aacea.gov.et/)\n2. **Soily** — Plot-level agricultural decision-support AI agent (Next.js PWA, Leaflet OSM, Python AI Agent, SQLite)\n3. **Enqu Made** — Mobile-first Ethiopian handmade crafts marketplace (Next.js, shadcn/ui, FastAPI Python 3.12, PostgreSQL)\n4. **Lib le Lib** — Privacy-first HIV support & verification mobile platform (React Native, Expo, NestJS, PostgreSQL)\n5. **Civic Eye** — Public infrastructure reporting platform for Addis Ababa City Administration (Laravel, Vue.js, PostgreSQL)\n6. **Safeland Cafe** — Real-time QR ordering and live kitchen KDS (Next.js, Node.js, WebSockets)\n\nYou can also click **See All Works** on this portfolio for in-depth case studies!`;
+    return `Here are some of my standout engineering projects:\n\n1. **Code Enforcement Management System (ICAMS / Denb)** — Deployed live municipal platform with offline-first PWA (https://denb.aacea.gov.et/)\n2. **Soily** — Plot-level agricultural decision-support AI agent (Next.js PWA, Leaflet OSM, Python AI Agent, SQLite)\n3. **Enqu Made** — Mobile-first Ethiopian handmade crafts marketplace (Next.js, shadcn/ui, FastAPI Python 3.12, PostgreSQL)\n4. **Lib le Lib** — Privacy-first HIV support & verification mobile platform (React Native, Expo, NestJS, PostgreSQL)\n5. **Civic Eye** — Public infrastructure reporting platform built at Fanos Tech P.L.C (Laravel, Vue.js, PostgreSQL)\n6. **Safeland Cafe** — Real-time QR ordering and live kitchen KDS built at Fanos Tech P.L.C (Next.js, NestJS, Socket.IO)\n\nYou can also click **See All Works** on this portfolio for in-depth case studies!`;
   }
 
   if (/contact|email|phone|hire|reach|call|telegram|message|interview/i.test(query)) {
@@ -329,7 +329,7 @@ async function callOpenRouter(apiKey, messages) {
         headers: {
           Authorization: `Bearer ${apiKey}`,
           "Content-Type": "application/json",
-          "HTTP-Referer": "https://awol-ibrahim.vercel.app",
+          "HTTP-Referer": "https://awol-ibrahim-dev.vercel.app",
           "X-Title": "Awol Ibrahim Portfolio"
         },
         body: JSON.stringify({

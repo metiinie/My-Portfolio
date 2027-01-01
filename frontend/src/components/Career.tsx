@@ -8,6 +8,25 @@ const getDisplayYear = (period: string) => {
   return matches ? matches[matches.length - 1] : period;
 };
 
+const getWorkModeInfo = (location: string) => {
+  if (/onsite\s*&\s*remote/i.test(location)) {
+    return { label: "Onsite & Remote", tone: "hybrid" };
+  }
+  if (/remote\s*\(while student\)/i.test(location)) {
+    return { label: "Remote · Student", tone: "student" };
+  }
+  if (/^onsite/i.test(location)) {
+    return { label: "Onsite", tone: "onsite" };
+  }
+  return { label: "Remote", tone: "remote" };
+};
+
+const formatPlaceOnly = (location: string) => {
+  return location
+    .replace(/^(Onsite\s*&\s*Remote|Onsite|Remote\s*\(While Student\)|Remote)\s*·\s*/i, "")
+    .trim();
+};
+
 const Career = () => {
   const { education, certifications, experiences } = config;
 
@@ -24,37 +43,45 @@ const Career = () => {
           <div className="career-timeline">
             <div className="career-dot"></div>
           </div>
-          {experiences.map((exp, index) => (
-            <div key={index} className="career-info-box">
-              <div className="career-info-in">
-                <div className="career-role">
-                  <h4>{exp.position}</h4>
-                  <h5>{exp.company}</h5>
-                  <span style={{ fontSize: "12px", color: "rgba(255, 255, 255, 0.74)", display: "block", marginTop: "3px" }}>
-                    {exp.period} &bull; {exp.location}
-                  </span>
-                </div>
-                <h3>{getDisplayYear(exp.period)}</h3>
-              </div>
-              <div className="career-details">
-                <p>{exp.description}</p>
-                {exp.technologies && exp.technologies.length > 0 && (
-                  <div className="career-tech-pills">
-                    {exp.technologies.slice(0, 6).map((tech, tIdx) => (
-                      <span key={tIdx} className="career-tech-pill">
-                        {tech}
+          {experiences.map((exp, index) => {
+            const mode = getWorkModeInfo(exp.location);
+            const place = formatPlaceOnly(exp.location);
+            return (
+              <div key={index} className="career-info-box">
+                <div className="career-info-in">
+                  <div className="career-role">
+                    <h4>{exp.position}</h4>
+                    <h5>{exp.company}</h5>
+                    <div className="career-meta-row">
+                      <span className="career-meta-text">
+                        {exp.period} &bull; {place}
                       </span>
-                    ))}
+                      <span className={`career-mode-badge career-mode-${mode.tone}`}>
+                        {mode.label}
+                      </span>
+                    </div>
                   </div>
-                )}
+                  <h3>{getDisplayYear(exp.period)}</h3>
+                </div>
+                <div className="career-details">
+                  <p>{exp.description}</p>
+                  {exp.technologies && exp.technologies.length > 0 && (
+                    <div className="career-tech-pills">
+                      {exp.technologies.slice(0, 6).map((tech, tIdx) => (
+                        <span key={tIdx} className="career-tech-pill">
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
         {/* Credentials: Education & Certifications */}
         <div className="career-credentials">
-          {/* Education Block */}
           {education && (
             <div className="education-section">
               <div className="credentials-subhead">
@@ -66,7 +93,9 @@ const Career = () => {
                 <div className="edu-header">
                   <div>
                     <h4 className="edu-title">{education.degree}</h4>
-                    <span className="edu-institution">{education.institution} &bull; {education.location}</span>
+                    <span className="edu-institution">
+                      {education.institution} &bull; {education.location}
+                    </span>
                   </div>
                   <span className="edu-period">{education.period}</span>
                 </div>
@@ -83,7 +112,6 @@ const Career = () => {
             </div>
           )}
 
-          {/* Certifications Block */}
           {certifications && certifications.length > 0 && (
             <div className="certifications-section">
               <div className="credentials-subhead">

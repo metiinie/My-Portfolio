@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://awol-ibrahim.vercel.app/sitemap.xml
+Sitemap: https://awol-ibrahim-dev.vercel.app/sitemap.xml

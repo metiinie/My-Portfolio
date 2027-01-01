@@ -56,14 +56,14 @@ const techStack: TechItem[][] = [
     { name: "Git", badge: "GT", color: "#F05032", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg", url: "https://git-scm.com" },
     { name: "GitHub", badge: "GH", color: "#FFFFFF", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg", url: "https://github.com", invertOnDark: true },
     { name: "Playwright", badge: "PW", color: "#45BA4B", url: "https://playwright.dev" },
-    { name: "OpenCV", badge: "CV", color: "#5C3EE8", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg", url: "https://opencv.org" },
-    { name: "Postman", badge: "PM", color: "#FF6C37", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg", url: "https://postman.com" },
+    { name: "Vitest", badge: "VT", color: "#729B1B", url: "https://vitest.dev" },
     { name: "Jest", badge: "JT", color: "#C21325", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg", url: "https://jestjs.io" },
+    { name: "OpenCV", badge: "CV", color: "#5C3EE8", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg", url: "https://opencv.org" },
   ],
-  // Row 5 - 4 items (Markup, ORMs & Admin)
+  // Row 5 - 4 items (APIs, Real-Time, ORMs & Admin)
   [
-    { name: "HTML5", badge: "H5", color: "#E34F26", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg", url: "https://developer.mozilla.org/en-US/docs/Web/HTML" },
-    { name: "CSS3", badge: "C3", color: "#1572B6", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg", url: "https://developer.mozilla.org/en-US/docs/Web/CSS" },
+    { name: "Socket.IO", badge: "IO", color: "#FFFFFF", url: "https://socket.io" },
+    { name: "Postman", badge: "PM", color: "#FF6C37", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg", url: "https://postman.com" },
     { name: "SQLAlchemy", badge: "SA", color: "#D71F00", url: "https://www.sqlalchemy.org" },
     { name: "Filament", badge: "FM", color: "#F59E0B", url: "https://filamentphp.com" },
   ],

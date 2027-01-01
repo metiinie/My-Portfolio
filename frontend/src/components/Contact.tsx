@@ -179,6 +179,21 @@ const Contact = () => {
             </div>
 
             <div className="contact-list-row">
+              <span className="contact-row-label">RESUME</span>
+              <div className="contact-row-val-group">
+                <a
+                  href="/resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="contact-row-value contact-ext-link"
+                  data-cursor="disable"
+                >
+                  View PDF Resume <MdArrowOutward className="ext-arrow" aria-hidden="true" />
+                </a>
+              </div>
+            </div>
+
+            <div className="contact-list-row">
               <span className="contact-row-label">SOCIAL</span>
               <div className="contact-row-val-group contact-social-links">
                 <a

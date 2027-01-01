@@ -1,23 +1,23 @@
 # Awol Ibrahim Ayalew — Professional Portfolio & Engineering Showcase
 
-[![Live Portfolio](https://img.shields.io/badge/Portfolio-Live_Preview-8b5cf6?style=for-the-badge&logo=vercel)](https://awol-ibrahim.vercel.app/)
+[![Live Portfolio](https://img.shields.io/badge/Portfolio-Live_Preview-8b5cf6?style=for-the-badge&logo=vercel)](https://awol-ibrahim-dev.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-metiinie-24292e?style=for-the-badge&logo=github)](https://github.com/metiinie)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-awolbuilds-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/awolbuilds)
 
 > **Full-Stack Web & Cross-Platform Mobile Developer**  
-> *3 Years of Experience · Web Apps, Mobile Engineering, RESTful APIs & Business Management Systems*  
+> *2+ Years of Experience · Web Apps, Mobile Engineering, RESTful APIs & Business Management Systems*  
 > *I build secure, role-based applications that translate complex business requirements into practical, reliable, and user-friendly solutions.*
 
 ---
 
 ## 👨‍💻 About Me
 
-Full-Stack Web and Cross-Platform Mobile Developer with 3 years of experience across internships, professional engagements, and freelance projects based in Addis Ababa, Ethiopia. Experienced in developing web applications, mobile apps, RESTful APIs, and business management systems for government and private-sector clients. Skilled in building secure, role-based applications that translate complex business requirements into practical, reliable, and user-friendly solutions. Contributed to production platforms including **Civic Eye** for the Addis Ababa City Administration and a municipal **Code Enforcement Management System**, with a focus on clean, maintainable code, system reliability, and effective collaboration throughout the software development lifecycle.
+Full-Stack Web and Cross-Platform Mobile Developer with 2+ years of experience across internships, professional engagements, and freelance projects based in Addis Ababa, Ethiopia. Experienced in developing web applications, mobile apps, RESTful APIs, and business management systems for government and private-sector clients. Skilled in building secure, role-based applications that translate complex business requirements into practical, reliable, and user-friendly solutions. Built the live **Code Enforcement Management System** for the Addis Ababa City Administration and delivered **Civic Eye** and **Safeland Cafe** at Fanos Tech, with a focus on clean, maintainable code, system reliability, and effective collaboration throughout the software development lifecycle.
 
 - 📧 **Email**: [abumahilkerim@gmail.com](mailto:abumahilkerim@gmail.com)
 - 📱 **Phone**: +251 918 982 161
 - 📍 **Location**: Addis Ababa, Ethiopia
-- 🌐 **Portfolio**: [awol-ibrahim.vercel.app](https://awol-ibrahim.vercel.app)
+- 🌐 **Portfolio**: [awol-ibrahim-dev.vercel.app](https://awol-ibrahim-dev.vercel.app)
 - 🔗 **LinkedIn**: [linkedin.com/in/awolbuilds](https://www.linkedin.com/in/awolbuilds)
 - 🐙 **GitHub**: [github.com/metiinie](https://github.com/metiinie)
 
@@ -52,23 +52,22 @@ Full-Stack Web and Cross-Platform Mobile Developer with 3 years of experience ac
 - Participated in sprint planning, code reviews, and technical documentation, consistently delivering maintainable code under project deadlines.
 - Completed the full structured internship programme and received a formal completion certificate and recommendation letter.
 
-### 4. **Fullstack Developer (Freelance)** | Addis Ababa City Administration, Innovation & Technology Development Bureau
+### 4. **Freelance Full-Stack Developer** | Addis Ababa City Administration, Innovation & Technology Development Bureau
 *Mar 2026 – Aug 2026 | Onsite & Remote · Addis Ababa, Ethiopia*
-- Designed and delivered **Civic Eye**, a community-driven public infrastructure reporting platform built on an evidence-first, trust-based model enabling citizens to report and validate local problems with photo and geolocation evidence.
-- Built a secure multi-role system for citizens, moderators, and city administrators using Laravel, Vue.js, PostgreSQL, and a RESTful API backend.
-- Collaborated directly onsite with city officials and remotely to align the platform with real government workflows; awarded an official freelance completion letter upon delivery.
+- Built the live municipal **Code Enforcement Management System (ICAMS / Denb)** (`Laravel`, `Filament`, `Next.js`, `PWA`, `Dexie.js`), digitizing urban violation tracking with offline-first field synchronization and full audit trails.
+- Worked directly onsite with city officials and remotely to align the platform with real government workflows; received an official freelance completion letter upon handover.
 
 ### 5. **Software Engineering Intern** | Zemenay Tech
 *Sep 2025 – Jan 2026 | Remote (While B.Sc. Student) · Addis Ababa, Ethiopia*
-- Worked remotely while completing my B.Sc. degree to develop frontend and backend features for client-facing web applications using React.js and Node.js within an agile development team.
+- Worked remotely while completing my B.Sc. degree to develop interface components and REST endpoints for client-facing web applications using React.js and Node.js within an agile development team.
 - Engaged in daily standups, sprint retrospectives, and peer code reviews, building strong collaborative engineering habits.
 - Completed the internship programme and received both a completion certificate and a formal recommendation letter.
 
-### 6. **Fullstack Developer (Freelance)** | Fanos Tech P.L.C
+### 6. **Freelance Full-Stack Developer** | Fanos Tech P.L.C
 *Jan 2024 – Jan 2025 | Remote (While B.Sc. Student) · Addis Ababa, Ethiopia*
-- Worked remotely during university studies to build the **Code Enforcement Management System** for the Addis Ababa city government, a Laravel and Filament platform digitizing urban rule-violation tracking and public awareness campaigns.
-- Implemented secure, role-based data flows and full audit trails, translating complex government operational workflows into a reliable digital solution.
-- Awarded a recommendation letter following successful project handover and client acceptance.
+- Worked remotely during university studies to build **Civic Eye** (`Laravel`, `Vue.js`, `PostgreSQL`), enabling citizens to report public infrastructure problems with photo and GPS evidence alongside review and escalation workflows for moderators and administrators.
+- Built **Safeland Cafe** (`Next.js`, `NestJS`, `Socket.IO`, `PostgreSQL`), a real-time QR table ordering system synchronizing customer, waiter, kitchen display (KDS), and manager views.
+- Awarded a formal recommendation letter following successful project delivery.
 
 ---
 
@@ -78,7 +77,7 @@ Full-Stack Web and Cross-Platform Mobile Developer with 3 years of experience ac
 - **Freelance Completion Letter**: Addis Ababa City Administration, Innovation & Technology Development Bureau (Mar 2026 – Aug 2026)
 - **Internship Completion Certificate**: Zemenay Tech (Sep 2025 – Jan 2026)
 - **Recommendation Letter**: Fanos Tech P.L.C (Jan 2024 – Jan 2025)
-- **Hackathon Certifications**: More than 5 hackathon awards and competitive engineering recognitions
+- **Hackathon Certifications**: 5+ hackathon awards and competitive engineering recognitions (2023 – 2026)
 
 ---
 
@@ -98,10 +97,10 @@ Full-Stack Web and Cross-Platform Mobile Developer with 3 years of experience ac
    - Strict medical verification gates and server-side privacy boundaries.
 5. **Civic Eye — Infrastructure Reporting & Discovery Platform**
    - *Stack*: Laravel · Vue.js · PostgreSQL · RESTful API · Geolocation
-   - Delivered for the Addis Ababa City Administration; evidence-first infrastructure issue verification.
+   - Built at Fanos Tech P.L.C; evidence-first infrastructure issue reporting with photo & GPS verification and moderator/admin escalation workflows.
 6. **Safeland Cafe — Full-Stack QR Ordering System**
-   - *Stack*: Next.js · Node.js · WebSockets · PostgreSQL
-   - Multi-role real-time ordering for customers, waiters, kitchen display (KDS), and managers.
+   - *Stack*: Next.js · NestJS · Socket.IO · PostgreSQL
+   - Built at Fanos Tech P.L.C; multi-role real-time ordering synchronizing customer, waiter, kitchen display (KDS), and manager views.
 7. **Ethiopian Farmers Market Platform**
    - *Stack*: Next.js · Node.js · PostgreSQL · Prisma · B2B Trade Facilitation
    - Direct B2B produce transaction structuring and verified fulfillment handoff.
@@ -129,8 +128,8 @@ Full-Stack Web and Cross-Platform Mobile Developer with 3 years of experience ac
 - **Frontend**: React.js, Next.js, Vue.js, React Native, Tailwind CSS, shadcn/ui, Bootstrap, Redux Toolkit
 - **Backend**: Node.js, NestJS, Laravel, FastAPI, Django, Flask, SQLAlchemy, Alembic, REST APIs
 - **Databases & Messaging**: PostgreSQL (standard & Neon serverless), MySQL, SQLite, MongoDB, Firestore, Redis, Elasticsearch, Kafka, RabbitMQ
-- **DevOps & Cloud**: Docker, GCP, AWS, Serverless Cloud Functions, CI/CD pipelines, Firebase, IIS, Vercel, Render
-- **Tools**: Git, Postman, Visual Studio Code, Filament, OpenCV, Playwright
+- **DevOps & Cloud**: Docker, GCP, AWS, Serverless Cloud Functions, CI/CD pipelines, Firebase, Vercel, Render
+- **Tools**: Git, Postman, Visual Studio Code, Filament, OpenCV, Playwright, Vitest, Jest
 - **Applied AI & AI-Assisted Development**: Soily AI, OpenCV Face Recognition, LLM Evaluations, Human-in-the-Loop (HITL) Systems, Claude AI, Antigravity, Codex
 - **Cybersecurity (Specialized Focus)**: Bootcamps & hands-on AppSec, OWASP, and auth/RBAC hardening labs
 - **Human Languages**: English (Professional working proficiency), Amharic (Native)
@@ -144,6 +143,7 @@ Full-Stack Web and Cross-Platform Mobile Developer with 3 years of experience ac
 - **3D & Visuals**: Three.js, WebGL, GSAP, Lenis Smooth Scroll
 - **Styles**: Custom Vanilla CSS with responsive design system and glassmorphism
 - **Interactive AI Persona & Chess Engine**: Integrated on `/play` with serverless API
+- **Curriculum Vitae View**: Printable 4-page PDF CV at `/resume.pdf`
 
 ---
 
@@ -164,8 +164,8 @@ Full-Stack Web and Cross-Platform Mobile Developer with 3 years of experience ac
 
 ```bash
 # Clone the repository
-git clone https://github.com/metiinie/My_Personal_Portfolio.git
-cd My_Personal_Portfolio
+git clone https://github.com/metiinie/My-Portfolio.git
+cd My-Portfolio
 
 # 1. Start Backend Server
 cd backend

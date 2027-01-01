@@ -56,16 +56,16 @@ const getClientPersonaFallback = (query: string): string => {
     return "I graduated with a **B.Sc. in Software Engineering** from **Dire Dawa University** (**Jan 2021 – Jan 2026**). While completing my degree, I delivered remote freelance and internship projects (2024 – Jan 2026), and since graduating in Jan 2026 I work both onsite and remotely.";
   }
   if (/experience|career|job|afterquery/i.test(q)) {
-    return "I currently work remotely as a **Software Engineer - Applied AI** at **AfterQuery** (San Francisco, US), where I previously served as a **Full-Stack Software Engineer - Testing & Evaluation**. Since graduating in Jan 2026 I've worked both onsite and remotely (onsite at Qelem Meda Technologies, onsite & remote with Addis Ababa City Administration, and remotely at AfterQuery), following remote student engagements with Zemenay Tech and Fanos Tech (2024–Jan 2026).";
+    return "I currently work remotely as a **Software Engineer - Applied AI** at **AfterQuery** (San Francisco, US), where I previously served as a **Full-Stack Software Engineer - Testing & Evaluation**. Since graduating in Jan 2026 I've worked onsite at **Qelem Meda Technologies** and onsite & remotely for the **Addis Ababa City Administration** (building the live Code Enforcement System), following remote student engagements at **Zemenay Tech** and **Fanos Tech** (where I built Civic Eye and Safeland Cafe).";
   }
   if (/project|portfolio|work|civic|code|safe|wood|farm/i.test(q)) {
-    return "Some of my featured projects include **Code Enforcement Management System (ICAMS / Denb)** (deployed live at https://denb.aacea.gov.et/), **Soily** (plot-level Python AI agronomy agent), **Enqu Made** (Ethiopian handmade crafts marketplace in FastAPI & Next.js), **Lib le Lib** (privacy-first healthcare support app), **Civic Eye** (Addis Ababa infrastructure platform), and **Safeland Cafe**. Click 'See All Works' on the portfolio to explore them all!";
+    return "Some of my featured projects include **Code Enforcement Management System (ICAMS / Denb)** for the Addis Ababa City Administration (live at https://denb.aacea.gov.et/), **Soily** (plot-level Python AI agronomy agent), **Enqu Made** (Ethiopian handmade crafts marketplace in FastAPI & Next.js), **Lib le Lib** (privacy-first healthcare support app), **Civic Eye** (built at Fanos Tech P.L.C), and **Safeland Cafe** (built at Fanos Tech P.L.C, live at https://safe-land-cafe.vercel.app/). Click 'See All Works' on the portfolio to explore them all!";
   }
   if (/cyber|security|bootcamp|owasp/i.test(q)) {
     return "Under **What I Do**, my specialized focus is **Cybersecurity** — I'm actively completing cybersecurity bootcamps and hands-on AppSec labs alongside my production RBAC, Argon2id, and privacy-isolation engineering work.";
   }
   if (/skill|stack|technolog|react|vue|laravel|django|fastapi|python|node/i.test(q)) {
-    return "My primary tech stack covers React, Next.js, Vue.js, React Native, TypeScript, Python (FastAPI, Django), Node.js, NestJS, Laravel, PostgreSQL, Redis, Elasticsearch, Kafka, RabbitMQ, GCP/AWS, and Docker. I specialize in Applied AI workflows, high-throughput pipelines, and secure role-based systems.";
+    return "My primary tech stack covers React, Next.js, Vue.js, React Native, TypeScript, Python (FastAPI, Django), Node.js, NestJS, Socket.IO, Laravel, PostgreSQL, Redis, Elasticsearch, Kafka, RabbitMQ, GCP/AWS, Playwright, Vitest, Jest, and Docker. I specialize in Applied AI workflows, high-throughput pipelines, and secure role-based systems.";
   }
   if (/contact|email|phone|hire|reach/i.test(q)) {
     return "You can reach me directly at abumahilkerim@gmail.com or by phone at +251 918 982 161. You can also connect with me on LinkedIn (https://www.linkedin.com/in/awolbuilds) or GitHub (https://github.com/metiinie).";

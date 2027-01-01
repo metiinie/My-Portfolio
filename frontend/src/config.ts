@@ -4,9 +4,9 @@ export const config = {
         fullName: "Awol Ibrahim",
         initials: "AI",
         title: "Applied AI & Full-Stack Software Engineer",
-        subtitle: "3+ Years Experience · Applied AI, Full-Stack Web & Mobile Systems",
+        subtitle: "2+ Years Experience · Applied AI, Full-Stack Web & Mobile Systems",
         headline: "I build fast, reliable web, mobile, and Applied AI systems.",
-        description: "Software Engineer – Applied AI at AfterQuery and Full-Stack Web & Mobile Developer with 3+ years of experience shipping AI pipelines, decision-support agents, and production web & mobile platforms.",
+        description: "Software Engineer – Applied AI at AfterQuery and Full-Stack Web & Mobile Developer with 2+ years of experience shipping AI pipelines, decision-support agents, and production web & mobile platforms.",
         tagline: "Practical engineering. Reliable systems. Built for real users.",
         phone: "+251 918 982 161",
         roles: [
@@ -28,7 +28,7 @@ export const config = {
         github: "metiinie",
         githubUrl: "https://github.com/metiinie",
         linkedin: "https://www.linkedin.com/in/awolbuilds",
-        portfolio: "https://awol-ibrahim.vercel.app",
+        portfolio: "https://awol-ibrahim-dev.vercel.app",
         email: "abumahilkerim@gmail.com",
         phone: "+251 918 982 161",
         location: "Addis Ababa, Ethiopia",
@@ -41,7 +41,7 @@ export const config = {
         description: "I'm Awol Ibrahim Ayalew — a Software Engineer specializing in Applied AI and Full-Stack Web & Mobile systems, turning complex real-world problems into reliable production software.",
         story: [
             "Working remotely as a Software Engineer – Applied AI at AfterQuery (San Francisco), I build and scale Next.js web and Python desktop data-capturing workflows, LLM evaluation pipelines, and human-in-the-loop systems powered by GCP/AWS serverless functions, Redis, Elasticsearch, Kafka, and RabbitMQ. Previously at AfterQuery as a Full-Stack Software Engineer – Testing & Evaluation, I engineered TypeScript, React, Node.js, and SQL applications with strict RBAC and validation.",
-            "I earned my B.Sc. in Software Engineering from Dire Dawa University (Jan 2021 – Jan 2026), shipping remote freelance and internship engineering work while studying, and working across both onsite and remote teams since graduating in Jan 2026 — including Qelem Meda Technologies, Addis Ababa City Administration (Civic Eye), and Fanos Tech (Code Enforcement Management System at denb.aacea.gov.et) alongside Soily, Enqu Made, Lib le Lib, and Safeland Cafe."
+            "I earned my B.Sc. in Software Engineering from Dire Dawa University (Jan 2021 – Jan 2026), delivering remote engineering work as a student (Fanos Tech — Civic Eye and Safeland Cafe; Zemenay Tech) and working across onsite and remote teams since graduating in Jan 2026 — including Qelem Meda Technologies (onsite), Addis Ababa City Administration (Code Enforcement Management System at denb.aacea.gov.et), and AfterQuery, alongside Soily, Enqu Made, and Lib le Lib."
         ]
     },
     education: {
@@ -67,7 +67,7 @@ export const config = {
             organization: "Addis Ababa City Administration (IT Bureau)",
             period: "Mar 2026 - Aug 2026",
             location: "Onsite & Remote · Addis Ababa, Ethiopia",
-            description: "Official completion letter for delivering the Civic Eye city platform."
+            description: "Official completion letter for delivering the live municipal Code Enforcement Management System."
         },
         {
             title: "Internship Certificate & Recommendation",
@@ -81,7 +81,7 @@ export const config = {
             organization: "Fanos Tech P.L.C",
             period: "Jan 2024 - Jan 2025",
             location: "Remote (While Student) · Addis Ababa, Ethiopia",
-            description: "Awarded on municipal handover of the Addis Ababa Code Enforcement System."
+            description: "Awarded on delivery of Civic Eye and the Safeland Cafe QR ordering platform."
         },
         {
             title: "Competitive Hackathon Awards",
@@ -130,16 +130,16 @@ export const config = {
             technologies: ["React.js", "Node.js", "PostgreSQL", "TypeScript", "Agile"]
         },
         {
-            position: "Fullstack Developer (Freelance)",
+            position: "Freelance Full-Stack Developer",
             company: "Addis Ababa City Administration (IT Bureau)",
             period: "Mar 2026 - Aug 2026",
             location: "Onsite & Remote · Addis Ababa, Ethiopia",
-            description: "Collaborated onsite with city officials and remotely to deliver Civic Eye, a multi-role GPS & photo-evidence public infrastructure reporting platform built with Laravel, Vue.js, and PostgreSQL.",
+            description: "Collaborated onsite with city officials and remotely to build the municipal Code Enforcement Management System (ICAMS / Denb) using Laravel, Filament, Next.js, offline-first PWA sync, and full audit trails.",
             responsibilities: [
-                "Built Civic Eye with Laravel, Vue.js, PostgreSQL, GPS & photo verification",
-                "Awarded official freelance completion letter upon city handover"
+                "Built municipal violation tracking & offline-first field sync with Laravel, Filament & Next.js",
+                "Collaborated directly with city officials; awarded official freelance completion letter"
             ],
-            technologies: ["Laravel", "Vue.js", "PostgreSQL", "REST API", "Geolocation", "RBAC"]
+            technologies: ["Laravel", "Filament", "Next.js", "Dexie.js", "PostgreSQL", "Audit Trails"]
         },
         {
             position: "Software Engineering Intern",
@@ -154,16 +154,16 @@ export const config = {
             technologies: ["React.js", "Node.js", "Express", "JavaScript", "Agile"]
         },
         {
-            position: "Fullstack Developer (Freelance)",
+            position: "Freelance Full-Stack Developer",
             company: "Fanos Tech P.L.C",
             period: "Jan 2024 - Jan 2025",
             location: "Remote (While Student) · Addis Ababa, Ethiopia",
-            description: "Built Addis Ababa's Code Enforcement Management System remotely during university studies using Laravel, Filament, offline-first PWA sync, and full audit trails.",
+            description: "Built Civic Eye (GPS & photo-evidence infrastructure reporting with Laravel, Vue.js, and PostgreSQL) and Safeland Cafe (real-time QR ordering with Next.js, NestJS, and Socket.IO) remotely while studying; earned a formal recommendation letter.",
             responsibilities: [
-                "Built municipal violation tracking & offline-first field sync remotely with Laravel & Filament",
-                "Awarded recommendation letter following city acceptance"
+                "Built Civic Eye review & escalation workflows for moderators and admins (Laravel, Vue.js, PostgreSQL)",
+                "Engineered Safeland Cafe QR table ordering with Next.js, NestJS & Socket.IO"
             ],
-            technologies: ["Laravel", "Filament", "Next.js", "Dexie.js", "PostgreSQL", "Audit Trails"]
+            technologies: ["Laravel", "Vue.js", "Next.js", "NestJS", "Socket.IO", "PostgreSQL"]
         }
     ],
     projects: [
@@ -184,7 +184,7 @@ export const config = {
             description: "Live municipal platform for Addis Ababa digitizing urban violation tracking, field sync, and audit trails.",
             problem: "Field enforcement officers encounter spotty mobile connectivity and manual paper records, causing delays, lost citations, inconsistent audit trails, and compliance disputes.",
             solution: "Implemented offline-first synchronization with Dexie local storage, role-based access control, secure multi-actor workflows, and an administrative panel via Laravel Filament.",
-            engineeringStory: "Deployed in production at denb.aacea.gov.et and awarded a formal recommendation letter from Fanos Tech P.L.C following successful handover and acceptance by Addis Ababa city authorities.",
+            engineeringStory: "Deployed in production at denb.aacea.gov.et for the Addis Ababa City Administration (Innovation & Technology Development Bureau) and awarded an official completion letter upon handover.",
             link: "https://denb.aacea.gov.et/",
             github: "https://github.com/metiinie/Code-Enforcement",
             liveUrl: "https://denb.aacea.gov.et/"
@@ -267,7 +267,7 @@ export const config = {
             description: "Evidence-first civic infrastructure reporting platform with GPS geotagging, photo validation, and city escalation.",
             problem: "Municipal authorities face delays identifying broken infrastructure, while citizens lack a transparent, accountable channel to submit verifiable evidence without tedious paper bureaucracy.",
             solution: "Built a secure multi-role system for citizens, moderators, and city administrators featuring GPS coordinates, photo evidence validation, and an escalation pipeline connecting directly to municipal bureaus.",
-            engineeringStory: "Collaborated directly with city officials to align the platform with real government workflows. Awarded an official freelance completion letter upon delivery.",
+            engineeringStory: "Built at Fanos Tech P.L.C with multi-role moderation and escalation pipelines aligning with municipal reporting workflows, earning a formal recommendation letter.",
             link: "https://github.com/metiinie/public-awareness",
             github: "https://github.com/metiinie/public-awareness",
             liveUrl: ""
@@ -275,11 +275,11 @@ export const config = {
         {
             id: 3,
             title: "Safeland Cafe — Full-Stack QR Ordering System",
-            category: "Next.js · Node.js · WebSockets / Real-Time · PostgreSQL",
+            category: "Next.js · NestJS · Socket.IO · PostgreSQL",
             type: "featured",
             status: "Production-Grade Build",
             statusBadge: "Hospitality System",
-            technologies: "Next.js, Node.js, WebSockets, PostgreSQL, QR Code Routing, Role-Based Dashboards",
+            technologies: "Next.js, NestJS, Socket.IO, PostgreSQL, QR Code Routing, Role-Based Dashboards",
             image: "/images/safeland_cafe_1.png",
             images: [
                 "/images/safeland_cafe_1.png",
@@ -288,8 +288,8 @@ export const config = {
             ],
             description: "Zero-download QR table ordering platform synced in real time across customer, waiter, kitchen, and manager views.",
             problem: "Dining bottlenecks during peak cafe hours lead to order errors, delayed table service, and lack of real-time visibility between floor waiters and kitchen staff.",
-            solution: "Zero-download QR ordering for patrons synchronized via real-time WebSockets with live kitchen Kanban stations and manager reporting dashboards.",
-            engineeringStory: "Structured multi-station state management with low latency, resilient reconnects, and role-separated operational views.",
+            solution: "Zero-download QR ordering for patrons built with Next.js, NestJS, and Socket.IO synchronized with live kitchen display (KDS), waiter, and manager dashboards.",
+            engineeringStory: "Built at Fanos Tech P.L.C with resilient Socket.IO room state synchronization, low latency, and role-separated operational views.",
             link: "https://safe-land-cafe.vercel.app/",
             github: "https://github.com/metiinie/SafeLand_Cafe",
             liveUrl: "https://safe-land-cafe.vercel.app/"
@@ -428,7 +428,7 @@ export const config = {
         location: "Addis Ababa, Ethiopia",
         github: "https://github.com/metiinie",
         linkedin: "https://www.linkedin.com/in/awolbuilds",
-        portfolio: "https://awol-ibrahim.vercel.app",
+        portfolio: "https://awol-ibrahim-dev.vercel.app",
         twitter: "https://x.com/awolbuilds",
         facebook: "https://www.facebook.com/awolbuilds",
         instagram: "https://www.instagram.com/awolbuilds"
@@ -447,7 +447,7 @@ export const config = {
             num: "02",
             title: "MOBILE APPS",
             description: "iOS & Android apps with React Native & Expo",
-            details: "Offline-capable mobile apps (Civic Eye, Lib le Lib, Unique Equb) with Redux Toolkit, push notifications, and domain-tested logic.",
+            details: "Offline-capable mobile apps (Lib le Lib, Unique Equb, Multi-Vendor Food Delivery) with Redux Toolkit, push notifications, and domain-tested logic.",
             tools: ["React Native", "Expo", "Redux Toolkit", "TypeScript", "Jest", "Offline Caching"]
         },
         {
